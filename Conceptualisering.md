@@ -17,5 +17,5 @@ James heeft de leiding gekregen bij het proces van de vormgeving, omdat hij er e
 
 Idealiter komt er bij deze app meer kijken dan alleen "matchen", zoals een profiel pagina, en misschien zelfs een bookmarks/favorite pages als de tijd het toelaat. We willen ook een splash screen maken en een home page, zodat de app echt voelt als een app en niet alleen als een match functie. We proberen het wel binnen een mate van mogelijkheid te houden, en moeten daarom later nog definitief kijken wat er wel en niet in de app gaat komen. 
 
-<img src="https://github.com/kokjp1/ProjectTech/blob/798650e27de5a5f98a37629656ebe3f8fa4546a4/.wiki-images/appwireflow.png" width=25% height=25%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/appwireflow.png" width=25% height=25%>
 
