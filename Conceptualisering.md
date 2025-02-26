@@ -39,3 +39,11 @@ De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zi
     * Dotenv > gevoelige data veilig opslaan/gebruiken
 
 * `Programmeertalen` > .EJS .CSS .JS .ENV .JSON (.HTML?) 
+
+## Job Stories 
+
+Placeholders
+
+## Lo-fi Schermen 
+
+## Hi-Fi Schermen
