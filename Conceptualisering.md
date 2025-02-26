@@ -20,5 +20,5 @@ Idealiter komt er bij deze app meer kijken dan alleen "matchen", zoals een profi
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/appwireflow.png" width=45% height=45%>
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/sitemap.png" width=45% height=45%>
 
-De flowchart (**links**) laat zien wat de happy flow is voor de gebruiker van onze app. <br>
-De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zien en welke paginas de app in totaal gaat hebben uiteindelijk
+> De flowchart (**links**) laat zien wat de happy flow is voor de gebruiker van onze app. <br>
+> De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zien en welke paginas de app in totaal gaat hebben uiteindelijk
