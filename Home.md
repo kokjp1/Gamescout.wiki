@@ -1,4 +1,4 @@
-# Homepagina van de Wiki 
+# Welkom - Homepagina van de Wiki.
 
 ##  Project Informatie: 📃
 Teamleden:
