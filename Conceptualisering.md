@@ -29,7 +29,7 @@ De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zi
     * Gebruikers toevoegen aan de database (registreren) + Gebruikers valideren via de database (inloggen)
 
 * `Rawg.Io` > API voor de games die we willen gebruiken op onze app
-    * https://rawg.io/apidocs#use-cases
+    * https://rawg.io/apidocs
 
 * `Node.Js` > JS Environment > NPM Packages:
     * EJS > Frontend maken 
