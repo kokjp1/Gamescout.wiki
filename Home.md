@@ -9,4 +9,4 @@ Teamleden:
 
 Docent(en): 
 * Ivo Nijhuis
-*Sonja Rouwhorst
+* Sonja Rouwhorst
