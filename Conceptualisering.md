@@ -17,4 +17,6 @@ James heeft de leiding gekregen bij het proces van de vormgeving, omdat hij er e
 
 Idealiter komt er bij deze app meer kijken dan alleen "matchen", zoals een profiel pagina, en misschien zelfs een bookmarks/favorite pages als de tijd het toelaat. We willen ook een splash screen maken en een home page, zodat de app echt voelt als een app en niet alleen als een match functie. We proberen het wel binnen een mate van mogelijkheid te houden, en moeten daarom later nog definitief kijken wat er wel en niet in de app gaat komen. 
 
+![CnP_26022025_194942](https://github.com/user-attachments/assets/3181f652-b710-4cd4-80f5-1f5b87f223a1)
+
 ![](https://drive.google.com/file/d/1qmH2bwpO75AU8i0ZDYMgj9nEbfIvFJfk/view?usp=sharing)
