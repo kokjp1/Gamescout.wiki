@@ -2,10 +2,10 @@
 
 ##  Project Informatie:
 Teamleden:
-* James Kok - 500931100
-* Justin Admiraal - [studentnummer]
-* Braham Singh - [studentnummer]
-* Thijs Dekker - [studentnummer]
+* James Kok - 500931100 - **Frontend**
+* Justin Admiraal - [studentnummer] _Backend_
+* Braham Singh - [studentnummer] _Backend_
+* Thijs Dekker - [studentnummer] **Frontend**
 
 Docent(en): 
 * Ivo Nijhuis
