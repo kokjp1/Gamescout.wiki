@@ -46,4 +46,8 @@ Placeholders
 
 ## Lo-fi Schermen 
 
+placeholders
+
 ## Hi-Fi Schermen
+
+placeholders
