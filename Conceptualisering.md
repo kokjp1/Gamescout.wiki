@@ -1,3 +1,20 @@
 # Concept bedenken
 
-We willen een app maken over games. We moeten nog even kijken hoe en wat
+## Idee bedenken 💭
+
+We kwamen er al redelijk snel achter dat we iets met games wilde doen, omdat we daar alle 4 interesse in hebben. We zijn gaan kijken naar wat voor mogelijkheden er zouden zijn bij een "matching" app voor games. We kwamen daarbij uit op verschillende dingen zoals een soort tinder voor games, maar ook op het idee om gamers bij elkaar te laten komen aan de hand van hun favoriete games. We hebben er uiteindelijk voor gekozen om een product-persoon "match" app te gaan maken in plaats van een persoon-persoon "match" app. 
+
+## Onze app - [naam] 💡
+
+Elke gamer heeft er wel eens last van, niet weten wat je wilt spelen, of je huidige games zat zijn. Je kan de hele game store afzoeken, in de hoop dat je een leuk spel tegenkomt, maar de kans dat dat goed resultaat oplevert is minimaal. Dus wat ga je dan doen? Je gebruikt [naam]!
+
+[naam] wordt een app voor gamers. We willen een app maken die gamers helpt met andere games te vinden die ze leuk lijken. In de app kan je aan de hand van filters en search queries allemaal games ontdekken die bij jou wensen aansluiten. In een ideale wereld voegen we ook een profiel functie en een bookmark functie toe, zodat de gebruikers niet alleen onze app gebruiken voor het ontdekken van nieuwe games, maar ook voor het opslaan van games die ze in de toekomst willen spelen.
+
+
+## [naam] functies 🎛️
+
+James heeft de leiding gekregen bij het proces van de vormgeving, omdat hij er enthousiast over is en als hoofdtaak frontender heeft gekozen. 
+
+Idealiter komt er bij deze app meer kijken dan alleen "matchen", zoals een profiel pagina, en misschien zelfs een bookmarks/favorite pages als de tijd het toelaat. We willen ook een splash screen maken en een home page, zodat de app echt voelt als een app en niet alleen als een match functie. We proberen het wel binnen een mate van mogelijkheid te houden, en moeten daarom later nog definitief kijken wat er wel en niet in de app gaat komen. 
+
+![](https://drive.google.com/file/d/1qmH2bwpO75AU8i0ZDYMgj9nEbfIvFJfk/view?usp=sharing)
