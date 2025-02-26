@@ -10,3 +10,8 @@ Teamleden:
 Docent(en): 
 * Ivo Nijhuis
 * Sonja Rouwhorst
+
+## Quick start
+
+* [Conceptualisering](https://github.com/kokjp1/ProjectTech/wiki/Conceptualisering)
+* Normen en Waarden / Github Regels en standards
