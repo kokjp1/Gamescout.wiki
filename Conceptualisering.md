@@ -22,3 +22,20 @@ Idealiter komt er bij deze app meer kijken dan alleen "matchen", zoals een profi
 
 De flowchart (**links**) laat zien wat de happy flow is voor de gebruiker van onze app. <br>
 De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zien en welke paginas de app in totaal gaat hebben uiteindelijk
+
+## Techniek ⚙️</>
+
+* `MongoDB` > voor de databases van de gebruikers 
+    * Gebruikers toevoegen aan de database (registreren) + Gebruikers valideren via de database (inloggen)
+
+* `Rawg.Io` > API voor de games die we willen gebruiken op onze app
+    * https://rawg.io/apidocs#use-cases
+
+* `Node.Js` > JS Environment > NPM Packages:
+    * EJS > Frontend maken 
+    * Express > Web Server hosten / accessen
+    * MongoDB > MongoDB connecten met de code
+    * Nodemon > Server auto-refreshen
+    * Dotenv > gevoelige data veilig opslaan/gebruiken
+
+* `Programmeertalen` > .EJS .CSS .JS .ENV .JSON (.HTML?) 
