@@ -1,13 +1,9 @@
-
 ***
 ## - [Home](Home) 🏠
-
 ***
 ## - [Conceptualisering](Conceptualisering)  💭
-
 ***
 ## - [Github Standards & Rules](Github-standards-en-regels)  📑
-
 ***
 
 ## 📝 Verslagen (Reports) 📝
