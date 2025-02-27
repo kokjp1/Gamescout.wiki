@@ -1,10 +1,6 @@
 ## 🏠 Home page
-
-### - [Home](Home)  
-
-## 📌 Project Overview  
-### - [Conceptualisering](Conceptualisering)  
-### - [Github Standards & Rules](Github-standards-en-regels)  
+## - [Conceptualisering](Conceptualisering)  
+## - [Github Standards & Rules](Github-standards-en-regels)  
 
 ## 📝 Verslagen (Reports)  
 ### - [James' Verslag](Verslagen-James)  
