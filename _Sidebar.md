@@ -3,6 +3,7 @@
 ## - [Github Standards & Rules](Github-standards-en-regels)  📑
 
 <details><Summary>Fein</Summary>QWOOo</details>
+
 ## 📝 [Verslagen](Verslagen) 📝
 ### - [James' Verslag](Verslagen-James)  
 ### - [Justin's Verslag](Verslagen-Justin)  
