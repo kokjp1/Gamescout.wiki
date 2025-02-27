@@ -21,7 +21,7 @@ const randomWaarde = random
 
 * Starten van server
 
-NPX nodemon
+   * NPX nodemon
 
 
 
