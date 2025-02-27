@@ -1,6 +1,6 @@
 # Verslagen 
 
-🔗 [Verslag James]
+🔗 [Verslag James](Verslag James)
 
 🔗 [Verslag Justin]
 
