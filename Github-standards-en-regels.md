@@ -26,7 +26,8 @@ const randomWaarde = random
 
 * Starten van server
 
-   * NPX nodemon server.js
+   * npm nodemon server.js
+   * npm start
 
 * MongoDB overal toegankelijk -> 0.0.0.0
 
