@@ -17,9 +17,9 @@ let voorbeeldVariabele = random
 const randomWaarde = random
 ```
 
-* functions functies zetten we met de ...
+* functions functies zetten we met de **function**
 ```js 
-=>
+function()
 ```
 
 * We schrijven de code en de variabele namen in het **engels**
