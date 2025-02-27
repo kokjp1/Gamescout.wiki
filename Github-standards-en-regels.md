@@ -9,6 +9,10 @@
     * regelmatig de branches naar de main pushen, zodat de frontend en de backend op elkaars code kunnen bouwen
     * laat de code eerst valideren door een teamlid
 
+## Branch Conventions 
+
+* Naam van Bewerker - desbetreffende functie - af / wip (work in progress)
+
 ## naming conventions
 
 * variabelen **EN** functies noemen we via camelCase 
