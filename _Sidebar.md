@@ -1,4 +1,4 @@
-## 🏠 Home page
+## - [Home](Home)
 ## - [Conceptualisering](Conceptualisering)  
 ## - [Github Standards & Rules](Github-standards-en-regels)  
 
