@@ -1,8 +1,8 @@
-## - [Home](Home)
-## - [Conceptualisering](Conceptualisering)  
-## - [Github Standards & Rules](Github-standards-en-regels)  
+## - [Home](Home) 🏠
+## - [Conceptualisering](Conceptualisering)  💭
+## - [Github Standards & Rules](Github-standards-en-regels)  📑
 
-## 📝 Verslagen (Reports)  
+## 📝 Verslagen (Reports) 📝
 ### - [James' Verslag](Verslagen-James)  
 ### - [Justin's Verslag](Verslagen-Justin)  
 ### - [Braham's Verslag](Verslagen-Person3)  
