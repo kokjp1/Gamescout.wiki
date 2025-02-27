@@ -29,5 +29,5 @@ const randomWaarde = random
 
    * NPX nodemon
 
-
+* Update de IP-adres als je op een onbekende locatie aan het werk bent
 
