@@ -19,5 +19,9 @@ const randomWaarde = random
 * Taal
 
 
+* Starten van server
+
+NPX nodemon
+
 
 
