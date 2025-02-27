@@ -2,7 +2,7 @@
 ## - [Conceptualisering](Conceptualisering)  💭
 ## - [Github Standards & Rules](Github-standards-en-regels)  📑
 
-<details></details>
+<details><Summary>Fein</Summary></details>
 ## 📝 [Verslagen](Verslagen) 📝
 ### - [James' Verslag](Verslagen-James)  
 ### - [Justin's Verslag](Verslagen-Justin)  
