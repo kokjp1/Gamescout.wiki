@@ -13,6 +13,8 @@
 
 * Naam van Bewerker - desbetreffende functie - af / wip (work in progress)
 
+
+
 ## naming conventions
 
 * variabelen **EN** functies noemen we via camelCase 
