@@ -25,7 +25,6 @@ function()
 * We schrijven de code en de variabele namen in het **engels**
 
 * Starten van server
-
    * npm nodemon (server.js)
    * npm start
 
