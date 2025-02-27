@@ -3,7 +3,7 @@
 ##  Project Informatie: 📃
 Teamleden:
 * James Kok - 500931100 - **Frontend**
-* Justin Admiraal - [studentnummer] _Backend_
+* Justin Admiraal - 500904597 _Backend_
 * Braham Singh - [studentnummer] _Backend_
 * Thijs Dekker - [studentnummer] **Frontend**
 
