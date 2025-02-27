@@ -22,13 +22,11 @@ const randomWaarde = random
 =>
 ```
 
-* Taal
-  * Engels
-
+* We schrijven de code en de variabele namen in het **engels **
 
 * Starten van server
 
-   * NPX nodemon
+   * NPX nodemon server.js
 
-* Update de IP-adres als je op een onbekende locatie aan het werk bent
+* MongoDB overal toegankelijk -> 0.0.0.0
 
