@@ -23,6 +23,7 @@ const randomWaarde = random
 ```
 
 * Taal
+  *Engels
 
 
 * Starten van server
