@@ -26,7 +26,7 @@ function()
 
 * Starten van server
 
-   * npm nodemon server.js
+   * npm nodemon (server.js)
    * npm start
 
 * MongoDB overal toegankelijk -> 0.0.0.0
