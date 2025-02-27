@@ -3,7 +3,7 @@
 ## - [Github Standards & Rules](Github-standards-en-regels)  📑
 
 
-## 📝 Verslagen (Reports) 📝
+## 📝 [Verslagen](Verslagen) 📝
 ### - [James' Verslag](Verslagen-James)  
 ### - [Justin's Verslag](Verslagen-Justin)  
 ### - [Braham's Verslag](Verslagen-Person3)  
