@@ -16,4 +16,8 @@ let voorbeeldVariabele = random
 const randomWaarde = random
 ```
 
+* Taal
+
+
+
 
