@@ -1,6 +1,6 @@
 ## 🏠 Home page
 
-#### - [Home](Home)  
+### - [Home](Home)  
 
 ## 📌 Project Overview  
 ### - [Conceptualisering](Conceptualisering)  
