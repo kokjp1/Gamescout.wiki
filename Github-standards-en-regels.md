@@ -22,7 +22,7 @@ const randomWaarde = random
 =>
 ```
 
-* We schrijven de code en de variabele namen in het **engels **
+* We schrijven de code en de variabele namen in het **engels**
 
 * Starten van server
 
