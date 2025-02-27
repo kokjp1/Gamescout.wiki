@@ -7,6 +7,7 @@
 
 * We maken branches **per persoon** en we sturen ze naar de `main` branch als je klaar bent met een onderdeel.
     * regelmatig de branches naar de main pushen, zodat de frontend en de backend op elkaars code kunnen bouwen
+    * laat de code eerst valideren door een teamlid
 
 ## naming conventions
 
