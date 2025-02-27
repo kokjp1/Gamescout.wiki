@@ -2,8 +2,10 @@
 
 ## Basis regels github
 
-* **_ALTIJD_** eerst fetchen -> en pullen voor dat je begint met werken.
-    * Nadat je klaar bent, commit je de code en push je het (via github destop)
+* Gekozen dev platform: **Github Desktop**, overzichtelijk om de git flow apart te hebben van de IDE + hele simpele interface met heel veel functionaliteit
+
+* **_❗ALTIJD❗_** eerst fetchen en pullen voor dat je begint met werken.
+    * Nadat je klaar bent, commit je de code en push je het.
 
 * We maken branches **per persoon** en we sturen ze naar de `main` branch als je klaar bent met een onderdeel.
     * regelmatig de branches naar de main pushen, zodat de frontend en de backend op elkaars code kunnen bouwen
