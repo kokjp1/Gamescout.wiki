@@ -17,6 +17,11 @@ let voorbeeldVariabele = random
 const randomWaarde = random
 ```
 
+* functions **EN** functies zetten we met de ...
+```js 
+=>
+```
+
 * Taal
 
 
