@@ -65,7 +65,7 @@ De gewenste uitkomst van onze website is om de gebruiker een goede game toe te w
 Scherm ontwerpen 🎨
 
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher1.jpg" width=45% height=45%>
-<img src=https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher2.jpg" width=45% height=45%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher2.jpg" width=45% height=45%>
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher3.jpg" width=45% height=45%>
-<img src=https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher4.jpg" width=45% height=45%>
-<img src=https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher2white.jpg" width=45% height=45%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher4.jpg" width=45% height=45%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher2white.jpg" width=45% height=45%>
