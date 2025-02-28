@@ -4,16 +4,16 @@
 
 We kwamen er al redelijk snel achter dat we iets met games wilde doen, omdat we daar alle 4 interesse in hebben. We zijn gaan kijken naar wat voor mogelijkheden er zouden zijn bij een "matching" app voor games. We kwamen daarbij uit op verschillende dingen zoals een soort tinder voor games, maar ook op het idee om gamers bij elkaar te laten komen aan de hand van hun favoriete games. We hebben er uiteindelijk voor gekozen om een product-persoon "match" app te gaan maken in plaats van een persoon-persoon "match" app. 
 
-## Onze app - [naam] 💡
+## Onze app - GameScouter 💡
 
 ### Doelgroep 
 
-Elke gamer heeft er wel eens last van, niet weten wat je wilt spelen, of je huidige games zat zijn. Je kan de hele game store afzoeken, in de hoop dat je een leuk spel tegenkomt, maar de kans dat dat goed resultaat oplevert is minimaal. Dus wat ga je dan doen? Je gebruikt [naam]!
+Elke gamer heeft er wel eens last van, niet weten wat je wilt spelen, of je huidige games zat zijn. Je kan de hele game store afzoeken, in de hoop dat je een leuk spel tegenkomt, maar de kans dat dat goed resultaat oplevert is minimaal. Dus wat ga je dan doen? Je gebruikt GameScouter!
 
-[naam] wordt een app voor gamers. We willen een app maken die gamers helpt met andere games te vinden die ze leuk lijken. In de app kan je aan de hand van filters en search queries allemaal games ontdekken die bij jou wensen aansluiten. In een ideale wereld voegen we ook een profiel functie en een bookmark functie toe, zodat de gebruikers niet alleen onze app gebruiken voor het ontdekken van nieuwe games, maar ook voor het opslaan van games die ze in de toekomst willen spelen.
+GameScouter wordt een app voor gamers. We willen een app maken die gamers helpt met andere games te vinden die ze leuk lijken. In de app kan je aan de hand van filters en search queries allemaal games ontdekken die bij jou wensen aansluiten. In een ideale wereld voegen we ook een profiel functie en een bookmark functie toe, zodat de gebruikers niet alleen onze app gebruiken voor het ontdekken van nieuwe games, maar ook voor het opslaan van games die ze in de toekomst willen spelen.
 
 
-## [naam] functies 🎛️
+## GameScouter functies 🎛️
 
 > James heeft de leiding gekregen bij het proces van de vormgeving, omdat hij er enthousiast over is en als hoofdtaak frontender heeft gekozen. 
 
