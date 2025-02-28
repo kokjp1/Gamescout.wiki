@@ -1,4 +1,4 @@
-# regels voor team 5 
+# Regels voor team 5 
 
 ## Basis regels github
 
