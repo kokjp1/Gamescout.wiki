@@ -44,6 +44,8 @@ De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zi
 
 Placeholders
 
+De gebruiker wil weten welke games er zijn om te spelen en welke games er bij de gebruiker past. //Op deze manier hoeft de gebruiker niet meer te zoeken op google naar leuke games om te spelen. De gebruiker
+
 ## Lo-fi Schermen 
 
 placeholders
