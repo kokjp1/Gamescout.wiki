@@ -62,7 +62,7 @@ De website is gebruiksvriendelijk in gebruik en makkelijk te gebruiken voor begi
 
 De gewenste uitkomst van onze website is om de gebruiker een goede game toe te wijzen, waar de gebruiker blij mee is en veel game plezier mee zal hebben.
 
-Scherm ontwerpen 🎨
+## Scherm ontwerpen 🎨
 
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher1.jpg" width=45% height=45%>
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher2.jpg" width=45% height=45%>
