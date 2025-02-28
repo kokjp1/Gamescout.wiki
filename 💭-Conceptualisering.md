@@ -41,8 +41,15 @@ De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zi
 * `Programmeertalen` > .EJS .CSS .JS .ENV .JSON (.HTML?) 
 
 ## Job Stories 
+### Registreren en inloggen
+* Wanneer de gebruiker onze website gaat gebruiken, wil hij eerst een account aan kunnen maken en hiermee kunnen inloggen, zodat hij vaker gebruik kan maken van de site om altijd nieuwe games te vinden.
+### Matching functionaliteit
+* Wanneer de gebruiker nieuwe games wilt ontdekken, wil hij een matching functie kunnen gebruiken, zodat de gebruiker een goede manier heeft om nieuwe bijpassende games te vinden.
+* Wanneer de gebruiker nieuwe games wilt ondekken, wil hij zijn favoriete game genres kunnen kiezen en filteren, zodat hij games kan vinden die onder deze genres vallen.
+### Game detailpagina
+* Wanneer de gebruiker de gematchde games te zien krijgt, wil hij de mogelijkheid hebben om op een gematchde game te klikken, zodat hij meer te weten kan komen over deze game.
+* Wanneer de gebruiker de gematchde games te zien krijgt, wil hij de mogelijkheid hebben om op een gematchde game op te slaan, zodat hij de games op een ander moment kan terugvinden.
 
-Placeholders
 
 De gebruiker wil weten welke games er zijn om te spelen en welke games er bij de gebruiker past. (Op deze manier hoeft de gebruiker niet meer te zoeken op google naar leuke games om te spelen). De gebruiker komt op onze website, omdat de gebruiker graag een nieuwe game wil tegenkomen om te spelen. De website is gebruiksvriendelijk in gebruik en makkelijk te gebruiken voor beginners. De gewenste uitkomst van onze website is om de gebruiker een goede game toe te wijzen, waar de gebruiker blij mee is en veel game plezier mee zal hebben.
 
