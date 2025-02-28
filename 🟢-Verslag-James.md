@@ -55,3 +55,5 @@ Om de elementen van ons ontwerp duidelijk te maken heb ik een [stylesheet](https
     --menu-box-shadow: 0px 0px 0.5em rgba(0, 0, 0, 0.25);
 
 </details>
+
+Daarnaast heb ik [schermen uitgewerkt](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#scherm-ontwerpen-%EF%B8%8F) zodat het coderen en visualiseren van de app makkelijker wordt. Ik heb geleerd dat coderen zonder een voorbeeld (ontworpen schermen) het je veel moeilijker maakt. Als je een richtlijn hebt om vanaf te werken gaat het coderen veel soepeler en is het dus ook leuker. 
