@@ -11,3 +11,4 @@ Ik heb een [Technische Analyse](https://github.com/kokjp1/ProjectTech/wiki/%F0%9
 Daarnaast heb ik aan de hand van [Job Stories en een User Story](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#job-stories-) mij ingeleefd in de gebruiker en zijn/haar wensen. Hierdoor heb ik een beter beeld van wat er verwacht wordt van de app en heb ik een beter begrip van het ontwerpprobleem.
 
 ## 🎨 Verbeelden & Conceptualiseren
+
