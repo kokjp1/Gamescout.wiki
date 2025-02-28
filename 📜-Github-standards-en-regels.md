@@ -11,7 +11,7 @@
     * regelmatig de branches naar de main pushen, zodat de frontend en de backend op elkaars code kunnen bouwen
     * laat de code eerst valideren door een teamlid
 
-## Branch Conventions 
+## Branch Conventions - Pull Request naming
 
 * Naam van Bewerker - desbetreffende functie - af / wip (work in progress)
 
@@ -33,8 +33,7 @@ function()
 * We schrijven de code en de variabele namen in het **engels**
 
 * Starten van server
-   * npm nodemon (server.js)
-   * npm start
+    * ```npx nodemon server.js```
 
 * MongoDB overal toegankelijk -> 0.0.0.0
 
