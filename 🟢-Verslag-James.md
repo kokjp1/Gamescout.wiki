@@ -56,6 +56,6 @@ Om de elementen van ons ontwerp duidelijk te maken heb ik een [stylesheet](https
 
 </details>
 
-Daarnaast heb ik [schermen uitgewerkt](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#scherm-ontwerpen-%EF%B8%8F) zodat het coderen en visualiseren van de app makkelijker wordt. Ik heb geleerd dat coderen zonder een voorbeeld (ontworpen schermen) het je veel moeilijker maakt. Als je een richtlijn hebt om vanaf te werken gaat het coderen veel soepeler en is het dus ook leuker. Om op deze schermen te komen
+Daarnaast heb ik [schermen uitgewerkt](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#scherm-ontwerpen-%EF%B8%8F) zodat het coderen en visualiseren van de app makkelijker wordt. Ik heb geleerd dat coderen zonder een voorbeeld (ontworpen schermen) het je veel moeilijker maakt. Als je een richtlijn hebt om vanaf te werken gaat het coderen veel soepeler en is het dus ook leuker. Om op deze schermen te komen heb ik een aantal schetsen gemaakt van de app / de interacties in de app
 
 Ook heb ik een [Sitemap en een Interaction Flowchart](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#gamescouter-functies-%EF%B8%8F) gemaakt. De sitemap dient het idee van de app duidelijk in kaart te brengen en is een simpel overzicht voor de routes/paginas van de app. De Interaction Flowchart is bedoelt om ons in te leven in de gebruiker, zodat wij kunnen kijken of er oppervlakkige problemen vroegtijdig opgelost kunnen worden. Hiermee houden we vanaf dag 1 de UX in ons hoofd  
