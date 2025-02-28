@@ -44,7 +44,7 @@ De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zi
 
 Placeholders
 
-De gebruiker wil weten welke games er zijn om te spelen en welke games er bij de gebruiker past. //Op deze manier hoeft de gebruiker niet meer te zoeken op google naar leuke games om te spelen. De gebruiker
+De gebruiker wil weten welke games er zijn om te spelen en welke games er bij de gebruiker past. (Op deze manier hoeft de gebruiker niet meer te zoeken op google naar leuke games om te spelen). De gebruiker komt op onze website, omdat de gebruiker graag een nieuwe game wil tegenkomen om te spelen. De website is gebruiksvriendelijk in gebruik en makkelijk te gebruiken voor beginners. De gewenste uitkomst van onze website is om de gebruiker een goede game toe te wijzen, waar de gebruiker blij mee is en veel game plezier mee zal hebben.
 
 ## Lo-fi Schermen 
 
