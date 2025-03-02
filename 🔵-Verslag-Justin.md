@@ -5,5 +5,4 @@ Ik reflecteer elke week op waarmee ik mijn CMD competenties heb ontwikkeld.
 ## Oriënteren en begrijpen 👁️
 We zitten in de beginfase van ons project dus ben ook ik bezig geweest met het oriënteren. Als eerst ben ik bezig geweest met het orienteren over de technologieen die mogelijk van pas kunnen komen bij ons project, zoals een API die we kunnen gebruiken "Rawg.io". Dit is een API die aangeroepen kan worden voor game data, we hebben een test api call gemaakt en gekeken welke mogelijkheden er zijn. Zo kunnen we zowel de data overzetten naar ons eigen database, of elke keer wanneer de server opstart een API call maken voor de data.
 
-Verder heb ik Job stories opgesteld en ben ik de User story nagegaan om mij in te leven in de gebruiker om de behoeften en wensen van de gebruiker te vertalen naar verschillende functies die wij kunnen ontwerpen om aan deze behoeften te voldoen. 
-
+Naast het orienteren in de techniek heb ik mij ook verdiept in de gebruiker door het opstellen van Job stories en de analyse van de User Story. Hiermee kon ik de behoeften en wensen van de gebruiker beter begrijpen, om deze vervolgens te vertalen naar verschillende functies die wij kunnen ontwerpen om aan deze behoeftes te voldoen. 
