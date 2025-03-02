@@ -1,2 +1,2 @@
 # Reflectie Project Tech
-Ik reflecteer elke week op wat ik heb gedaan waarmee ik mijn CMD competenties ontwikkel.
+Ik reflecteer elke week op waarmee ik mijn CMD competenties ontwikkel.
