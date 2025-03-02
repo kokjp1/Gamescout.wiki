@@ -14,4 +14,4 @@ Docent(en):
 ## Quick start 🔗
 
 * [Conceptualisering](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering)
-* [Normen en Waarden / Github Regels en standards](https://github.com/kokjp1/ProjectTech/wiki/Github-standards-en-regels)
+* [Normen en Waarden / Github Regels en standards](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%93%9C-Github-standards-en-regels)
