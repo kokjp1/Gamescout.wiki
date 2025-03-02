@@ -7,5 +7,5 @@ We zitten in de beginfase van ons project dus ben ook ik bezig geweest met het o
 
 Naast het orienteren in de techniek heb ik mij ook verdiept in de gebruiker, door het opstellen van Job stories en de user story te analyseren. Ik heb de behoeftes en wensen van de gebruiker in kaart gebracht, en deze vervolgens vertaald naar verschillende functies die wij kunnen ontwerpen om aan deze behoeftes te voldoen. 
 
-Verbeelden en conceptualiseren 🎨
+## Verbeelden en conceptualiseren 🎨
 Deze week ben ik bezig geweest met het analyseren van de doelgroep om de verwachtingen van deze doelgroep te bepalen. Daarnaast ben ook ik aan de slag gegaan met de wireframes en een styleguide om de eerste stap te zetten waarmee we ons product kunnen visualiseren en de gebruikerservaring in kaart kunnen brengen.
