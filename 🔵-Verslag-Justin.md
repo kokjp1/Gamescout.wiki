@@ -1,5 +1,5 @@
 # Reflectie Project Tech
-Ik reflecteer elke week op waarmee ik mijn CMD competenties heb ontwikkeld.
+Ik reflecteer elke week op de ontwikkeling van mijn CMD competenties
 
 # Week 1
 ## Oriënteren en begrijpen 👁️
