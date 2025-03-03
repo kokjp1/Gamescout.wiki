@@ -1,7 +1,7 @@
 # Reflectie Project Tech
-Ik reflecteer elke week op de ontwikkeling van mijn CMD competenties
+Ik reflecteer vanaf week 3 elke week op de ontwikkeling van mijn CMD competenties!
 
-# Week 1
+# Week 3
 ## Oriënteren en begrijpen 👁️
 We zitten in de beginfase van ons project dus ben ook ik bezig geweest met het oriënteren. Als eerst ben ik bezig geweest met het oriënteren over de technologieën die mogelijk van pas kunnen komen bij ons project, zoals een API die we kunnen gebruiken "Rawg.io". Dit is een API die aangeroepen kan worden voor game data, we hebben een test api call gemaakt en gekeken welke mogelijkheden er zijn. Zo kunnen we zowel de data overzetten naar ons eigen database, of elke keer wanneer de server opstart een API call maken voor de data.
 
