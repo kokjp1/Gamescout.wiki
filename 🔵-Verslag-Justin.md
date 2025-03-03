@@ -10,4 +10,4 @@ Naast het orienteren in de techniek heb ik mij ook verdiept in de gebruiker, doo
 ## Verbeelden en conceptualiseren 🎨
 Deze week ben ik bezig geweest met het analyseren van de doelgroep om de verwachtingen van deze doelgroep te bepalen. Daarnaast ben ook ik aan de slag gegaan met de wireframes en een styleguide om de eerste stap te zetten waarmee we ons product kunnen visualiseren en de gebruikerservaring in kaart kunnen brengen.
 
-# Week 2
+# Week 4
