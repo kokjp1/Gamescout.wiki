@@ -37,3 +37,5 @@ function()
 
 * MongoDB overal toegankelijk -> 0.0.0.0
 
+* Filters en sorteren laten we zien in de vorm van...
+
