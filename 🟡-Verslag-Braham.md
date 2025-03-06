@@ -18,11 +18,11 @@ Verder heb ik onderzoek gedaan naar wat de meest efficiënte en prestatie effect
 
     * In de eerste week in teamverband heb ik alle benodigde elementen geïnstalleerd en rechtgezet op mijn MacBook en op mijn PC, zodat ik direct te werk kan gaan met het coderen in de backend. 
 
-Ik heb de MongoDB server opgezet om vervolgens als database te kunnen gebruiken. Ook de koppeling is hierbij opgesteld.
+    * Ik heb de MongoDB server opgezet om vervolgens als database te kunnen gebruiken. Ook de koppeling is hierbij opgesteld.
 
-Microsoft live share bekeken en geinstalleerd om vervolgens in teamverband te kunnen gebruiken. Op deze manier kunnen de teamleden samen aan de code zitten, zonder het steeds te moeten pushen.
+    * Microsoft live share bekeken en geinstalleerd om vervolgens in teamverband te kunnen gebruiken. Op deze manier kunnen de teamleden samen aan de code zitten, zonder het steeds te moeten pushen.
 
-Deze week heb ik onderzocht hoe we het beste een API kunnen gebruiken en welke API er handig zijn om te gebruiken voor onze website. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
+    * Deze week heb ik onderzocht hoe we het beste een API kunnen gebruiken en welke API er handig zijn om te gebruiken voor onze website. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
 
 
 * Verbeelden en conceptualiseren
