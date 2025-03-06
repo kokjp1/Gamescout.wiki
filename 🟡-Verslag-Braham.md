@@ -24,8 +24,7 @@ Verder heb ik onderzoek gedaan naar wat de meest efficiënte en prestatie effect
 
     * Deze week heb ik onderzocht hoe we het beste een API kunnen gebruiken en welke API er handig zijn om te gebruiken voor onze website. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
 
-
-* Verbeelden en conceptualiseren
+##Verbeelden en conceptualiseren
 
   * Welke belangen van de eindgebruiker heb je verwerkt in het concept?
 
