@@ -10,6 +10,8 @@ We kwamen er al redelijk snel achter dat we iets met games wilde doen, omdat we 
 
 Elke gamer heeft er wel eens last van, niet weten wat je wilt spelen, of je huidige games zat zijn. Je kan de hele game store afzoeken, in de hoop dat je een leuk spel tegenkomt, maar de kans dat dat goed resultaat oplevert is minimaal. Dus wat ga je dan doen? Je gebruikt GameScouter!
 
+Met GameScouter willen we zowel nieuwe als ervaren gamers van alle leeftijden aanspreken die opzoek zijn naar nieuwe games om te spelen, gebaseerd op hun eigen ingevulde voorkeuren.
+
 GameScouter wordt een app voor gamers. We willen een app maken die gamers helpt met andere games te vinden die ze leuk lijken. In de app kan je aan de hand van filters en search queries allemaal games ontdekken die bij jou wensen aansluiten. In een ideale wereld voegen we ook een profiel functie en een bookmark functie toe, zodat de gebruikers niet alleen onze app gebruiken voor het ontdekken van nieuwe games, maar ook voor het opslaan van games die ze in de toekomst willen spelen.
 
 
