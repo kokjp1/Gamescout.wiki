@@ -44,7 +44,7 @@ De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zi
     * Bcrypt > Wachtwoorden versleutelen via hashing (npm hash)
     * ESLint > Linter om fouten uit JS te halen
     * ListJS > Makkelijk toegankelijke en dynamische lists maken
-    * XSS > Code uit URL/Inputs verwijderen voor je het verwerkt
+    * XSS > Veiligheidsmaatregel
 
 * `Programmeertalen` > .EJS .CSS .JS .ENV .JSON (.HTML?) 
 
