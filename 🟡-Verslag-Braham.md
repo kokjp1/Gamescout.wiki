@@ -12,12 +12,11 @@ Verder heb ik onderzoek gedaan naar wat de meest efficiënte en prestatie effect
 
 
 
-
-* Oriënteren en begrijpen
+## Oriënteren en begrijpen
 
   * In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?
 
-      * In de eerste week in teamverband heb ik alle benodigde elementen geïnstalleerd en rechtgezet op mijn MacBook en op mijn PC, zodat ik direct te werk kan gaan met het coderen in de backend. 
+    * In de eerste week in teamverband heb ik alle benodigde elementen geïnstalleerd en rechtgezet op mijn MacBook en op mijn PC, zodat ik direct te werk kan gaan met het coderen in de backend. 
 
 Ik heb de MongoDB server opgezet om vervolgens als database te kunnen gebruiken. Ook de koppeling is hierbij opgesteld.
 
