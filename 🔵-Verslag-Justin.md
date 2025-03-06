@@ -10,4 +10,8 @@ Naast het orienteren in de techniek heb ik mij ook verdiept in de gebruiker, doo
 ## Verbeelden en conceptualiseren 🎨
 Deze week heb ik gewerkt aan het concretiseren van de doelgroep om een goed beeld te hebben voor wie we de applicatie gaan maken, en wat ze gaan ervaren. Tot slot had ik James geholpen/input gegeven voor de wireframes van ons design, om ons product te kunnen visualiseren en de gebruikerservaring in kaart te brengen.
 
+## protoypen
+register/login verbonden met database
+
 # Week 4
+register/login, security
