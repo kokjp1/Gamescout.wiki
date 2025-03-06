@@ -41,8 +41,7 @@ De sitemap (**rechts**) geeft een beeld van hoe onze routes eruit kunnen gaan zi
     * MongoDB > MongoDB connecten met de code
     * Nodemon > Server auto-refreshen
     * Dotenv > gevoelige data veilig opslaan/gebruiken
-    * Bcrypt > Wachtwoorden versleutelen
-    * Hash > Dependency van Bcrypt
+    * Bcrypt > Wachtwoorden versleutelen via hashing (npm hash)
     * ESLint > Linter om fouten uit JS te halen
     * ListJS > Makkelijk toegankelijke en dynamische lists maken
     * XSS > Code uit URL/Inputs verwijderen voor je het verwerkt
