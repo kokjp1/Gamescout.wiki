@@ -22,19 +22,5 @@ De basis van deze functionaliteit hadden we al van de individuele opdrachten, ma
       email: registeringEmail,
       password: hashedPassword,
     });`
-`    const passwordMatch = await bcrypt.compare(formPassword, account.password);
-    // If the password is incorrect
-    if (!passwordMatch) {
-      return res.render("login.ejs", {
-        errorMessageUsernameOrEmail: "",
-        errorMessagePassword: "Incorrect password, please try again.",
-      });
-    }`
-    const passwordMatch = await bcrypt.compare(formPassword, account.password);
-    // If the password is incorrect
-    if (!passwordMatch) {
-      return res.render("login.ejs", {
-        errorMessageUsernameOrEmail: "",
-        errorMessagePassword: "Incorrect password, please try again.",
-      });
-    }
+
+
