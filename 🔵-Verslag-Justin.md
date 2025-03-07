@@ -12,9 +12,9 @@ Deze week heb ik gewerkt aan het concretiseren van de doelgroep om een goed beel
 
 # Week 4
 ## Prototypen en uitwerken ⚒
-Deze week ben ik met name gegroeid in het prototypen en uitwerken. Ik ben bezig geweest met het eerste deel van de prototypeontwikkeling in de backend, het uitwerken van de inlogfunctionaliteit. Hieronder valt zowel het registreren als inloggen. Het is nog steeds een W.I.P maar we zijn al aardig ver.
+Deze week ben ik met name gegroeid in het prototypen en uitwerken. Ik ben bezig geweest met het eerste deel van de prototypeontwikkeling in de backend, het uitwerken van de inlogfunctionaliteit. Hieronder valt zowel het registreren als inloggen. Het kan nog altijd verfijnd worden, maar we zijn al een heel eind. 
 
-De basis van deze functionaliteit hadden we al van de individuele opdrachten, maar ik heb het passend gemaakt, samen met braham, in ons project. Bij registreren van account komt het in onze database en kunnen de gegevens gebruikt worden om in te loggen. Werken met de database (insert, find) is voor mijn nu duidelijk. Tijdens het registreren/inloggen hebben we ook een aantal errorchecks om foutieve gegevens te voorkomen. Verder heb ik geleerd hoe je met bcrypt kan werken en dit toegepast om de wachtwoorden van onze users te hashen.
+De basis van deze functionaliteit hadden we al van de individuele opdrachten, maar ik heb het passend gemaakt, samen met braham, in ons project. Bij registreren van account komt het in onze database en kunnen de gegevens gebruikt worden om in te loggen. Werken met de database (insert, find) is voor mijn nu duidelijk. Tijdens het registreren/inloggen hebben we ook een aantal errorchecks om foutieve gegevens te voorkomen. Tot slot zijn we bezig geweest met security measures voor onze gegevens en hebben we xss en bcrypt toegepast, mede back-ender braham is bezig geweest met xss en ik met bcrypt. Ik heb dan ook geleerd wat xss is en hoe je met bcrypt kan werken, om dit vervolgens toe te passen om de wachtwoorden van onze users te hashen.
 
 registerPassword hashen\
 `const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);`\
