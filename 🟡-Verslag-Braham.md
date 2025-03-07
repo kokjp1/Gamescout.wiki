@@ -2,7 +2,7 @@
 
 ## Week 3 team
 
-### Oriënteren en begrijpen
+### Oriënteren en begrijpen 🤔
 
 * In de eerste week in teamverband heb ik alle benodigde elementen geïnstalleerd en rechtgezet op mijn MacBook en op mijn PC, zodat ik direct te werk kan gaan met het coderen in de backend. 
 
@@ -12,7 +12,7 @@
 
 * Ik ben gegroeid in de competentie oriënteren en begrijpen, doordat ik API's heb leren gebruiken en heb gekeken welke API er allemaal zijn om te gebruiken voor ons eindproduct. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
 
-### Verbeelden en conceptualiseren
+### Verbeelden en conceptualiseren 💭
 
 * Ik heb de user story opgesteld om een beter beeld te krijgen wat de gebruiker zou kunnen doen op onze website. Ook wil ik weten wat het doel van de gebruiker zal zijn op de website en of dit behaald kan worden. Aan de hand van ons onderwerp en de needs van de gebruiker heb ik de user story op kunnen stellen. De needs hierin is het verkrijgen van een game aan de hand van de preferentie van de gebruiker en het onderwerp is gaming. Hierbij matchen wij de games aan de gebruiker, zodat de gebruiker direct een game kan vinden die de gebruiker kan spelen.
 
@@ -21,7 +21,7 @@
 
 In deze week zijn we verder gegaan aan onze website en hebben we de inlogfunctionaliteiten stabiel gemaakt. In de les kregen we extra stof over security van de website. Ik was erg geïnteresseerd in het beveiligen van de website, waardoor ik zelf op zoek ben gegaan op NPM naar de modules die in de les verteld werden, om zo de website beter te kunnen beveiligen. Ik heb de beveiliging samen met mijn mede backender aangepakt. Zelf ben ik aan de slag gegaan met xss beveiligen en Justin was aan de slag gegaan met crypt. Met xss kun je de website beveiligen tegen side scripting. Hierdoor kunnen cyber aanvallers geen script uitvoeren op onze website.
 
-### Prototype en uitwerken
+### Prototype en uitwerken 🧐
 
 * Ik heb een cooldown timer gemaakt dat afgaat als de gebruiker te vaak zijn wachtwoord of gebruikersnaam fout in typt. De code heb ik wel gemaakt met behulp van Copilot, maar is achteraf gecheckt en getest door mij, zodat alles kloppend is.
 
