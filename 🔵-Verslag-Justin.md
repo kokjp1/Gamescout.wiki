@@ -15,12 +15,10 @@ Deze week heb ik gewerkt aan het concretiseren van de doelgroep om een goed beel
 Deze week ben ik met name gegroeid in het prototypen en uitwerken. Ik ben bezig geweest met het eerste deel van de prototypeontwikkeling in de backend, het uitwerken van de inlogfunctionaliteit. Hieronder valt zowel het registreren als inloggen. Het is nog steeds een W.I.P maar we zijn al aardig ver.
 
 De basis van deze functionaliteit hadden we al van de individuele opdrachten, maar ik heb het passend gemaakt, samen met braham, in ons project. Bij registreren van account komt het in onze database en kunnen de gegevens gebruikt worden om in te loggen. Werken met de database (insert, find) is voor mijn nu duidelijk. Tijdens het registreren/inloggen hebben we ook een aantal errorchecks om foutieve gegevens te voorkomen. Verder heb ik geleerd hoe je met bcrypt kan werken en dit toegepast om de wachtwoorden van onze users te hashen.
-
-`const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);
-    registeredAccount = await activeCollection.insertOne({
-      username: registeringUsername,
-      email: registeringEmail,
-      password: hashedPassword,
-    });`
+***
+registerPassword hashen
+`const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);\ 
+inlogPassword checken/comparen met database password
+const passwordMatch = await bcrypt.compare(formPassword, account.password);`
 
 
