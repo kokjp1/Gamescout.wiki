@@ -22,10 +22,8 @@ Verder heb ik onderzoek gedaan naar wat de meest efficiënte en prestatie effect
 
     * Microsoft live share bekeken en geinstalleerd om vervolgens in teamverband te kunnen gebruiken. Op deze manier kunnen de teamleden samen aan de code zitten, zonder het steeds te moeten pushen.
 
-    * Deze week heb ik onderzocht hoe we het beste een API kunnen gebruiken en welke API er handig zijn om te gebruiken voor onze website. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
+    * Ik ben gegroeid in de competentie oriënteren en begrijpen, doordat ik API's heb leren gebruiken en heb gekeken welke API er allemaal zijn om te gebruiken voor ons eindproduct. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
 
 ## Verbeelden en conceptualiseren
 
-  * Welke belangen van de eindgebruiker heb je verwerkt in het concept?
-
-Wij hebben onderzocht wat wij wilden doen als onderwerp en voor wie wij willen ontwerpen. Aangezien wij allemaal van gamen houden hebben we voor een game website gekozen. Hierbij gaat het erom dat de gebruiker gematcht wordt met een game. Hierbij verwerken we het belang van de gebruiker die een nieuwe game zoekt die de gebruiker leuk zal vinden.
+Om een beter beeld te krijgen van wat de gebruiker precies wil en wat er allemaal gedaan kan worden op de website om dit te behalen heb ik een user story opgesteld.
