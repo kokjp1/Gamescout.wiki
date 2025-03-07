@@ -38,7 +38,9 @@ Verder heb ik onderzoek gedaan naar wat de meest efficiënte en prestatie effect
 
 Nu de code erin staat gemerged met de code van Justin ben ik erachter gekomen dat de cooldown timer niet werkt. Dit is nu aangepast in een comment versie in de “inlogfunctionaliteiten” branch. Hier zal er later nog eens als team naar gekeken worden. Ook zal de nuttigheid hiervan nog bepaald worden.
 
-`// const attempts = {};
+<details>
+<summary>De verkregen cooldown timer code</summary>
+// const attempts = {};
 
 // async function passwordCooldown(req, res) {
 //   try {
@@ -123,4 +125,5 @@ Nu de code erin staat gemerged met de code van Justin ben ik erachter gekomen da
 //     console.error(error);
 //     res.status(500).send("500: server error");
 //   }
-// }`
+// }
+</details>
