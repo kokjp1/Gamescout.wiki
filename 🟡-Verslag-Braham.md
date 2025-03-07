@@ -11,8 +11,10 @@ Verder heb ik onderzoek gedaan naar wat de meest efficiënte en prestatie effect
 
 
 
+## Week 1 team
 
-## Oriënteren en begrijpen
+
+### Oriënteren en begrijpen
 
 * In de eerste week in teamverband heb ik alle benodigde elementen geïnstalleerd en rechtgezet op mijn MacBook en op mijn PC, zodat ik direct te werk kan gaan met het coderen in de backend. 
 
@@ -22,6 +24,6 @@ Verder heb ik onderzoek gedaan naar wat de meest efficiënte en prestatie effect
 
 * Ik ben gegroeid in de competentie oriënteren en begrijpen, doordat ik API's heb leren gebruiken en heb gekeken welke API er allemaal zijn om te gebruiken voor ons eindproduct. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
 
-## Verbeelden en conceptualiseren
+### Verbeelden en conceptualiseren
 
 * Om een beter beeld te krijgen van wat de gebruiker precies wil en wat er allemaal gedaan kan worden op de website om dit te behalen heb ik een user story opgesteld.
