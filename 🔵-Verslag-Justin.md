@@ -17,7 +17,7 @@ Deze week ben ik met name gegroeid in het prototypen en uitwerken. Ik ben bezig 
 De basis van deze functionaliteit hadden we al van de individuele opdrachten, maar ik heb het passend gemaakt, samen met braham, in ons project. Bij registreren van account komt het in onze database en kunnen de gegevens gebruikt worden om in te loggen. Werken met de database (insert, find) is voor mijn nu duidelijk. Tijdens het registreren/inloggen hebben we ook een aantal errorchecks om foutieve gegevens te voorkomen. Verder heb ik geleerd hoe je met bcrypt kan werken en dit toegepast om de wachtwoorden van onze users te hashen.
 ***
 registerPassword hashen
-`const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);\ 
+`const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);`\ 
 inlogPassword checken/comparen met database password
 const passwordMatch = await bcrypt.compare(formPassword, account.password);`
 
