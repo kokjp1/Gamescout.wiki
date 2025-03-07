@@ -14,8 +14,7 @@
 
 ### Verbeelden en conceptualiseren
 
-* Om een beter beeld te krijgen van wat de gebruiker precies wil en wat er allemaal gedaan kan worden op de website om dit te behalen heb ik een user story opgesteld.
-
+* Ik heb de user story opgesteld om een beter beeld te krijgen wat de gebruiker zou kunnen doen op onze website. Ook wil ik weten wat het doel van de gebruiker zal zijn op de website en of dit behaald kan worden. Aan de hand van ons onderwerp en de needs van de gebruiker heb ik de user story op kunnen stellen. De needs hierin is het verkrijgen van een game aan de hand van de preferentie van de gebruiker en het onderwerp is gaming. Hierbij matchen wij de games aan de gebruiker, zodat de gebruiker direct een game kan vinden die de gebruiker kan spelen.
 
 
 ## Week 4 team
