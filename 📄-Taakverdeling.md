@@ -8,18 +8,24 @@ Onze algemene taakverdeling zal zijn:
 * *Back-end* - Braham
 
 ## Taakverdeling Front-end / To-Do's
-James 🟢
+
+James 🟢<br>
 Thijs 🟠
-- [ ] taak 
-- [ ] taak 
-- [ ] taak 
-- [ ] taak 
-- [ ] taak 
-- [ ] taak 
-- [ ] taak 
+
+- [ ] 🟢 File structure opzetten + boilerplates
+- [ ] 🟢 Readme.md
+- [ ] 🟢 Wiki opzetten/onderhouden
+- [ ] 🟢 Show Password functionality 
+- [ ] 🟢 Root Variabeles declareren
+- [ ] 🟢 Schermen ontworpen in Figma
+- [ ] 🟢 Splash Pagina (index.ejs)
+- [ ] 🟠 Bookmark pagina (bookmarks.ejs)
+- [ ] 🟠 Bestaande waardes corrigeren naar variabelen
 
 Taakverdeling Back-end / To-Do's
 
+Justin🔵<br>
+Braham🟡
 
 - [ ] taak 
 - [ ] taak 
