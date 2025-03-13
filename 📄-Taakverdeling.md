@@ -8,9 +8,23 @@ Onze algemene taakverdeling zal zijn:
 * *Back-end* - Braham
 
 ## Taakverdeling Front-end / To-Do's
+James 🟢
+Thijs 🟠
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
 
-## Taakverdeling Back-end / To-Do's
+Taakverdeling Back-end / To-Do's
 
 
-
- 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
+- [ ] taak 
