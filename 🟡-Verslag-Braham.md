@@ -116,3 +116,8 @@ Nu de login code erin staat gemerged met de registratie code van Justin ben ik e
 //   }
 // }
 </details>
+
+
+## Week 5 team
+
+In deze week hebben we de session toegepast in ons project, zodat de gebruiker in het systeem onthouden wordt. Op deze manier kan er content getoond worden die relevant is voor de gebruiker. Deze sessions code hebben ik en Justin samen geïmplementeerd in het project. Hieruit ben ik niet goed uitkgekomen met de sessions en Justin wel. Hierdoor hebben we besloten om de code van Justin over te nemen in het project en zo voort te zetten. Verder heb ik onderzoek gedaan naar het versnellen van het laadproces. Dit kan behaald worden door de npm "compressions" toe te passen. Met deze nam kun je de file file requests kleiner maken, waardoor er minder hoeveelheden data geladen hoeft te worden.
