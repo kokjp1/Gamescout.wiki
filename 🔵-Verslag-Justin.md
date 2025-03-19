@@ -28,3 +28,8 @@ inlogPassword checken/comparen met database password\
 `const passwordMatch = await bcrypt.compare(formPassword, account.password);`
 
 
+# Week 5
+Sessions
+
+# Week 6
+API
