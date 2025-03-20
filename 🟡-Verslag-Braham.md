@@ -1,8 +1,6 @@
 # Verslag Braham
 
-## Week 3 team
-
-### Oriënteren en begrijpen 🤔
+## Oriënteren en begrijpen 🤔
 
 * In de eerste week in teamverband heb ik alle benodigde elementen geïnstalleerd en rechtgezet op mijn MacBook en op mijn PC, zodat ik direct te werk kan gaan met het coderen in de backend. 
 
@@ -17,11 +15,8 @@
 * Ik heb de user story opgesteld om een beter beeld te krijgen wat de gebruiker zou kunnen doen op onze website. Ook wil ik weten wat het doel van de gebruiker zal zijn op de website en of dit behaald kan worden. Aan de hand van ons onderwerp en de needs van de gebruiker heb ik de user story op kunnen stellen. De needs hierin is het verkrijgen van een game aan de hand van de preferentie van de gebruiker en het onderwerp is gaming. Hierbij matchen wij de games aan de gebruiker, zodat de gebruiker direct een game kan vinden die de gebruiker kan spelen.
 
 
-## Week 4 team
 
-In deze week zijn we verder gegaan aan onze website en hebben we de inlogfunctionaliteiten stabiel gemaakt. In de les kregen we extra stof over security van de website. Ik was erg geïnteresseerd in het beveiligen van de website, waardoor ik zelf op zoek ben gegaan op NPM naar de modules die in de les verteld werden, om zo de website beter te kunnen beveiligen. Ik heb de beveiliging samen met mijn mede backender aangepakt. Zelf ben ik aan de slag gegaan met xss beveiligen en Justin was aan de slag gegaan met crypt. Met xss kun je de website beveiligen tegen side scripting. Hierdoor kunnen cyber aanvallers geen script uitvoeren op onze website.
-
-### Prototype en uitwerken 🧐
+## Prototype en uitwerken 🧐
 
 * Ik heb een cooldown timer gemaakt dat afgaat als de gebruiker te vaak zijn wachtwoord of gebruikersnaam fout in typt. De code heb ik wel gemaakt met behulp van Copilot, maar is achteraf gecheckt en getest door mij, zodat alles kloppend is.
 
@@ -118,6 +113,7 @@ Nu de login code erin staat gemerged met de registratie code van Justin ben ik e
 </details>
 
 
-## Week 5 team
+* Ik heb samen met Justin aan de sessions gewerkt en geëxperimenteerd met de verschillende mogelijkheden om dit toe te passen in ons project. Zelf is het mij niet goed gelukt om de session te implementeren in de code, omdat ik moeite had met het checken van de sessions in de cookies. Achteraf ben ik er wel achtergekomen dat de code die ik gemaakt had wel goed was en wel gebruikt kon worden met de code. Echter hebben ik en Justin beide ervoor gekozen om de code van Justin over te nemen en in de main te verwerken.
 
-In deze week hebben we de session toegepast in ons project, zodat de gebruiker in het systeem onthouden wordt. Op deze manier kan er content getoond worden die relevant is voor de gebruiker. Deze sessions code hebben ik en Justin samen geïmplementeerd in het project. Hieruit ben ik niet goed uitkgekomen met de sessions en Justin wel. Hierdoor hebben we besloten om de code van Justin over te nemen in het project en zo voort te zetten. Verder heb ik onderzoek gedaan naar het versnellen van het laadproces. Dit kan behaald worden door de npm "compressions" toe te passen. Met deze nam kun je de file file requests kleiner maken, waardoor er minder hoeveelheden data geladen hoeft te worden.
+* Zelf ben ik opzoek gegaan om de file-size van onze code zo klein mogelijk te maken, zodat de performance van het laden van de code zo snel mogelijk gaat. Dit heb ik gedaan aan de hand van de bpm "Compressions" Deze code heb ik wel succesvol in kunnen laden en de code is nu uitgekomen op 0-1 byte.
+
