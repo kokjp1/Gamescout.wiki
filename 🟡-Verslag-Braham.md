@@ -117,3 +117,4 @@ Nu de login code erin staat gemerged met de registratie code van Justin ben ik e
 
 * Zelf ben ik opzoek gegaan om de file-size van onze code zo klein mogelijk te maken, zodat de performance van het laden van de code zo snel mogelijk gaat. Dit heb ik gedaan aan de hand van de bpm "Compressions" Deze code heb ik wel succesvol in kunnen laden en de code is nu uitgekomen op 0-1 byte.
 
+## Evalueren 
