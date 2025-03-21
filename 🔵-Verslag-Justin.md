@@ -17,14 +17,14 @@ Deze week ben ik met name gegroeid in het prototypen en uitwerken. Ik ben bezig 
 De basis van deze functionaliteit hadden we al van de individuele opdrachten, maar ik heb het passend gemaakt, samen met Braham, in ons project. Bij registreren van account komt het in onze database en kunnen de gegevens gebruikt worden om in te loggen. Werken met de database (insert, find) is voor mijn nu duidelijk. Tijdens het registreren/inloggen hebben we ook een aantal errorchecks om foutieve gegevens te voorkomen. Tot slot zijn we bezig geweest met security measures voor onze gebruikergegevens en hebben we de packages xss en bcrypt toegepast, mede back-ender Braham is bezig geweest met xss en ik met bcrypt. Ik heb dan ook geleerd wat xss is en hoe je met bcrypt kan werken, om bcrypt vervolgens toe te passen om de wachtwoorden van onze users te hashen. Zie onderstaand code snippets hiervan.
 
 registerPassword hashen\
-`const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);`\
+`const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);`
 
 Vervolgens gegevens en hashedPassword in database inserten\
 `registeredAccount = await activeCollection.insertOne({
       username: registeringUsername,
       email: registeringEmail,
       password: hashedPassword,
-    });`\
+    });`
 
 inlogPassword checken/comparen met database password\
 `const passwordMatch = await bcrypt.compare(formPassword, account.password);`
