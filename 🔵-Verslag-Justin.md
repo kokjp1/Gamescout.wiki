@@ -18,12 +18,14 @@ De basis van deze functionaliteit hadden we al van de individuele opdrachten, ma
 
 registerPassword hashen\
 `const hashedPassword = await bcrypt.hash(registeringPassword, saltRounds);`\
+
 Vervolgens gegevens en hashedPassword in database inserten\
 `registeredAccount = await activeCollection.insertOne({
       username: registeringUsername,
       email: registeringEmail,
       password: hashedPassword,
     });`\
+
 inlogPassword checken/comparen met database password\
 `const passwordMatch = await bcrypt.compare(formPassword, account.password);`
 
@@ -33,8 +35,10 @@ inlogPassword checken/comparen met database password\
 Deze week ben ik samen met Braham bezig geweest met het uitwerken van ons prototype m.b.t sessions. De andere pagina's zijn nog niet tot stand gekomen dus heb ik er eerst voor gezorgd dat na het inloggen de userID wordt opgeslagen in de session userId. Vervolgens gebruiken we deze sessions userId om te checken of de gebruiker nog ingelogt is. 
 
 Vervolgens ging ik de gebruiker opzoeken in de database. Maar om dit te doen moest ik de string die je krijgt van je sessionId omzetten naar een objectId zodat ik de user in MongoDB kon opzoeken. De standaard methode die aangeraden werd is met "Objectid()" maar deze methode is deprecated sinds nieuwere versies van MongoDB. Hiervoor was ik opzoek gegaan, aan GPT gevraagd en er een nieuwe manier uit. Ik wilde de docent toch even raadplegen. Uiteindelijk kwamen we op een stackoverflow pagina uit die dit probleem aangaf, en kwam eruit dat er sinds kort een nieuwere methode is om dit omzetten te doen. Onderstaand wat stukjes code en de nieuwe methode die ik heb gebruikt;\
+
 userId in session storen\
 `req.session.userId = account._id;`\
+
 Check of gebruiker ingelogd is, zo niet log uit error\
 `  if (!req.session.userId) {
     return res.render("login.ejs", {
@@ -43,6 +47,7 @@ Check of gebruiker ingelogd is, zo niet log uit error\
       errorMessagePassword: "",
     });
   }`\
+
 Session user string omzetten en zoeken in database\
 `const userId = ObjectId.createFromHexString(req.session.userId);
 const user = await activeCollection.findOne({ _id: userId });`
