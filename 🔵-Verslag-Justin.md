@@ -53,4 +53,5 @@ Session user string omzetten en zoeken in database\
 const user = await activeCollection.findOne({ _id: userId });`
 
 # Week 6
-API
+## Prototypen en uitwerken ⚒ 
+Deze week ben ik samen met James bezig geweest met de API van Rawg.io.
