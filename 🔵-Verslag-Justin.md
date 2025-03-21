@@ -55,3 +55,6 @@ const user = await activeCollection.findOne({ _id: userId });`
 # Week 6
 ## Prototypen en uitwerken ⚒ 
 Deze week ben ik samen met James bezig geweest met de API van Rawg.io.
+
+# Samenvatting alle competenties
+(Richting het eind van het project)
