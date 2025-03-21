@@ -10,7 +10,7 @@ Ik heb een [Technische Analyse](https://github.com/kokjp1/ProjectTech/wiki/%F0%9
 
 Daarnaast heb ik aan de hand van [Job Stories en een User Story](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#job-stories-) mij ingeleefd in de gebruiker en zijn/haar wensen. Hierdoor heb ik een beter beeld van wat er verwacht wordt van de app en heb ik een beter begrip van het ontwerpprobleem.
 
-## 🎨 Verbeelden&Conceptualiseren
+## 🎨 Verbeelden & Conceptualiseren
 
 Om de elementen van ons ontwerp duidelijk te maken heb ik een [stylesheet](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#stylesheet-) gemaakt. Deze stylesheet helpt ook met het vertalen van ontwerp naar code. Ik heb bijv. een plugin in figma gebruikt om automatisch mijn CSS :root te laten genereren via mijn stylesheet. 
 <details>
