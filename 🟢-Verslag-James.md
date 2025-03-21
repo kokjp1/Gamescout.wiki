@@ -62,15 +62,18 @@ Ook heb ik een [Sitemap en een Interaction Flowchart](https://github.com/kokjp1/
 
 ## 🔧 Prototypen
 
+
+
 ## 🤔 Evalueren
 
+Tijdens de lessen probeer ik nuttige vragen te stellen en mijn docenten te betrekken in ons project. Ook vraag ik geregeld Ivo & Sonja om hulp bij mijn code / ons project, waardoor zij ook een kijkje krijgen in waar wij mee bezig zijn. Vaak komt hier dan ook nog andere nuttige feedback uit naast de vraag die ik eerst stelde. Ook krijg ik/wij vaak nog even een bevestiging dat we goed op weg zijn, wat mij persoonlijk motiveert om verder te werken. Ook laat dit de ontvangen feedback nog wat "completer" klinken, omdat je niet alleen de verbeterpunten te horen krijgt, maar ook wat er al goed gaat.
+
 ## 👥 Samen ontwerpen
+
+Ik vraag ook geregeld een Back-Ender in ons team te kijken naar de Front-End Code als ik ergens niet uit kom, of als ik ergens over twijfel. Door op deze manier mijn teamgenoten te betrekken in mijn werk voelt het minder als een harde grens tussen back- en frontend maar meer als 1 geheel. Ook kan ik me hierdoor toch nog uitgebreid bezig houden met de back-end, wat ik erg leuk en interessant vind. 
 
 ## 🗃️ Georganiseerd ontwerpen
 
 ## 👔 Professioneel ontwerpen
 
 ## ✅ Vakkundig ontwerpen
-
-
-
