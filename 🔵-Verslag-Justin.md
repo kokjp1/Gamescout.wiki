@@ -37,7 +37,7 @@ Deze week ben ik samen met Braham bezig geweest met het uitwerken van ons protot
 Vervolgens ging ik de gebruiker opzoeken in de database. Maar om dit te doen moest ik de string die je krijgt van je sessionId omzetten naar een objectId zodat ik de user in MongoDB kon opzoeken. De standaard methode die aangeraden werd is met "Objectid()" maar deze methode is deprecated sinds nieuwere versies van MongoDB. Hiervoor was ik opzoek gegaan, aan GPT gevraagd en er een nieuwe manier uit. Ik wilde de docent toch even raadplegen. Uiteindelijk kwamen we op een stackoverflow pagina uit die dit probleem aangaf, en kwam eruit dat er sinds kort een nieuwere methode is om dit omzetten te doen. Onderstaand wat stukjes code en de nieuwe methode die ik heb gebruikt;\
 
 userId in session storen\
-`req.session.userId = account._id;`\
+`req.session.userId = account._id;`
 
 Check of gebruiker ingelogd is, zo niet log uit error\
 `  if (!req.session.userId) {
@@ -46,7 +46,7 @@ Check of gebruiker ingelogd is, zo niet log uit error\
         "You have been logged out, please log in again.",
       errorMessagePassword: "",
     });
-  }`\
+  }`
 
 Session user string omzetten en zoeken in database\
 `const userId = ObjectId.createFromHexString(req.session.userId);
