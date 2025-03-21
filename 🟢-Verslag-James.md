@@ -63,9 +63,10 @@ Ook heb ik een [Sitemap en een Interaction Flowchart](https://github.com/kokjp1/
 ## 🔧 Prototypen
 
 <details>
-  <summary>View Code</summary>
+  <summary><b>Hoofdfunctionaliteit Matching API functie code</b></summary>
 
   ```javascript
+
   app.post("/gameFinderForm", gameFormHandler);
 
   async function gameFormHandler(req, res) {
@@ -93,15 +94,16 @@ Ook heb ik een [Sitemap en een Interaction Flowchart](https://github.com/kokjp1/
     );
 
     const response = await fetch(
-      `https://api.rawg.io/api/games?key=${apiKey}&dates=${gameReleaseDate}&genres=${gameGenres}&platforms=${gamePlatform}&tags=${gameMultiplayerSingleplayer}`
-      // eventueel achteraan nog &search_precise=true zetten
+      `https://api.rawg.io/api/games 
+       key=${apiKey}&dates=${gameReleaseDate}&genres=${gameGenres}&platforms=${gamePlatform}&tags=${gameMultiplayerSingleplayer}`
     );
 
     const data = await response.json();
 
     // console.log(data.results)
     console.log(
-      `https://api.rawg.io/api/games?key=${apiKey}&dates=${gameReleaseDate}&genres=${gameGenres}&platforms=${gamePlatform}&multiplayer=${gameMultiplayerSingleplayer}`
+      `https://api.rawg.io/api/games? 
+       key=${apiKey}&dates=${gameReleaseDate}&genres=${gameGenres}&platforms=${gamePlatform}&multiplayer=${gameMultiplayerSingleplayer}`
     );
 
     res.render("results.ejs", { games: data.results });
