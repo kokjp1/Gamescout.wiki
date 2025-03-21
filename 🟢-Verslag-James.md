@@ -76,6 +76,12 @@ Ik vraag ook geregeld een Back-Ender in ons team te kijken naar de Front-End Cod
 
 https://github.com/users/kokjp1/projects/8/views/1
 
+<details> <summary> demonstratie van Ons Github Project (Mijn taken highlighted) </summary> 
+
+<img src="https://github.com/user-attachments/assets/062d2c43-b067-46f3-808b-99becdb6184e" width="500">
+
+</details>
+
 Ik heb voor ons team een Github Project opgezet. Hiermee hopen we georganiseerder te werken. Ook is dit een makkelijke manier om ideeen bij te houden voor in de toekomst, en een gezamenlijke taakverdeling bij te houden. We kunnen hier onze taken bij houden die in progress zijn, of bijv. al klaar zijn. Dit is ook handig om bijv neer te zetten wie aan wat heeft gewerkt, zodat het ook duidelijk is dat de back-end en front-end elkaar helpen of samenwerken. 
 
 Daarnaast hou ik natuurlijk ook dit verslag bij waarin ik documenteer hoe ik me aan het ontwikkelen ben en wat ik allemaal doe tijdens dit project. Bij elke competentie vertel ik wat ik gedaan heb m.b.t. deze competentie en hoe ik er bijv. in ben gegroeid. 
