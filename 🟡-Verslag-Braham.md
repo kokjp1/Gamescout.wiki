@@ -18,6 +18,12 @@
 
 ## Prototype en uitwerken 🧐
 
+### Algemene werkzaamheden
+
+* In de backend heb ik mij over het algemeen bezig gehouden met: Node, routes en error handling. De functionaliteiten die de website meer leven in blazen heb ik hieronder verwerkt. 
+
+### Functionaliteiten
+
 * Ik heb een cooldown timer gemaakt dat afgaat als de gebruiker te vaak zijn wachtwoord of gebruikersnaam fout in typt. De code heb ik wel gemaakt met behulp van Copilot, maar is achteraf gecheckt en getest door mij, zodat alles kloppend is.
 
 Nu de login code erin staat gemerged met de registratie code van Justin ben ik erachter gekomen dat de cooldown timer niet werkt. Dit is nu aangepast in een comment versie in de “inlogfunctionaliteiten” branch. Hier zal er later nog eens als team naar gekeken worden. Ook zal de nuttigheid hiervan nog bepaald worden.
