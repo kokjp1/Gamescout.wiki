@@ -203,7 +203,7 @@ app.post('/resetPassword', async (req, res) => {
 
   res.status(200).json({ message: 'Password has been reset successfully.' });
 });
-</details
+</details>
 
 
 ## Evalueren 
