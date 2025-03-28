@@ -218,6 +218,10 @@ app.post('/resetPassword', async (req, res) => {
 
 ## Samen ontwerpen 👥
 
+* Samen met Justin waren wij verantwoordelijk voor de backend van de website. De samenwerking tussen ons ging erg goed, omdat wij elkaar altijd om feedback konden vragen. Ook als er een vraag is waar iemand op vast loopt kon de andere toch nog even meekijken naar de code om er een verbetering in te verwerken.
+
+Niet alleen backend heb ik om hulp gevraagd. Soms heb ik ook hulp gevraagd aan de James. Bij hem heb ik vele verschillende feedback kunnen verzamelen en toepassingen in mijn code kunnen verwerken die de website een boost geeft.
+
 ## Georganisseerd ontwerpen
 
 ## Professioneel ontwerpen
