@@ -123,13 +123,3 @@ Nu de login code erin staat gemerged met de registratie code van Justin ben ik e
 ## Evalueren 
 
 * Om na de prestatie van onze website na te gaan heb ik een extension gedownload in VS code. De extension heet Thunder Client. Met deze extension kan ik kijken naar wat de grootte is van het bestand en hoe snel de pagina wordt geladen. Op deze manier heb ik getest of de website een goede prestatie bied op het internet van tegenwoordig.
-
-<details>
-<summary>Verkregen resultaten bij de prestatie check</summary>
-![image](https://github.com/user-attachments/assets/faa8616c-8e3d-481c-ba2d-c005ec26f430)
-![image](https://github.com/user-attachments/assets/0aca1cb0-a2c9-40c9-ab13-c9f210c5ad67)
-![image](https://github.com/user-attachments/assets/ad2cf8b4-9bea-4917-9195-887396f557e5)
-![image](https://github.com/user-attachments/assets/b53847b0-93a7-47b7-90f7-40264e5eadb0)
-![image](https://github.com/user-attachments/assets/d2c6c01d-26a2-4719-a313-8b46d0f78235)
-![image](https://github.com/user-attachments/assets/dab4407a-69ea-4951-b802-eb803cc7ec4e)
-</details>
