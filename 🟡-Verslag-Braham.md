@@ -10,7 +10,7 @@
 
 * Ik ben gegroeid in de competentie oriënteren en begrijpen, doordat ik API's heb leren gebruiken en heb gekeken welke API er allemaal zijn om te gebruiken voor ons eindproduct. We zijn op de website [Rawg.io](http://rawg.io/) gekomen, maar kwamen erachter dat de website een server error had en moesten toen verder zoeken naar andere mogelijkheden. De dag later werd [Rawq.io](http://rawq.io/) wel online gezet en konden wij als team toch nog [Rawg.io](http://rawg.io/) gebruiken.
 
-### Verbeelden en conceptualiseren 💭
+## Verbeelden en conceptualiseren 💭
 
 * Ik heb de user story opgesteld om een beter beeld te krijgen wat de gebruiker zou kunnen doen op onze website. Ook wil ik weten wat het doel van de gebruiker zal zijn op de website en of dit behaald kan worden. Aan de hand van ons onderwerp en de needs van de gebruiker heb ik de user story op kunnen stellen. De needs hierin is het verkrijgen van een game aan de hand van de preferentie van de gebruiker en het onderwerp is gaming. Hierbij matchen wij de games aan de gebruiker, zodat de gebruiker direct een game kan vinden die de gebruiker kan spelen.
 
