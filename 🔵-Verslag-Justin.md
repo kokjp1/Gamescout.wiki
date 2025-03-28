@@ -10,7 +10,7 @@ Naast het oriënteren in de techniek heb ik mij ook verdiept in de gebruiker, do
 ## Verbeelden en conceptualiseren 🎨
 Deze week heb ik gewerkt aan het concretiseren van de doelgroep om een goed beeld te hebben voor wie we de applicatie gaan maken, en wat ze gaan ervaren. Tot slot had ik James geholpen/input gegeven voor de wireframes van ons design, om ons product te kunnen visualiseren en de gebruikerservaring in kaart te brengen.
 
-# Week 4
+# Week 4 
 ## Prototypen en uitwerken ⚒
 Deze week ben ik met name gegroeid in het prototypen en uitwerken. Ik ben bezig geweest met het eerste deel van de prototypeontwikkeling in de backend, het uitwerken van de inlogfunctionaliteit op onze eigen branch en dit vervolgens mergen met de main. Hieronder valt zowel het registreren als inloggen. Het kan nog altijd verfijnd worden, maar we zijn al een heel eind en het is 
 
@@ -34,7 +34,7 @@ inlogPassword checken/comparen met database password
 ```js
 const passwordMatch = await bcrypt.compare(formPassword, account.password);
 ```
-
+</details>
 
 # Week 5
 ## Prototypen en uitwerken ⚒ 
@@ -96,6 +96,35 @@ function fetchGameId() {
   fetch(`https://api.rawg.io/api/games/${gameIDResults[0]}?key=${apiKey}`);
 }
 ```
+# Week 7
+## Prototypen en uitwerken ⚒ 
+Deze week heb ik mij gestort op de detailpagina en heb ik een start gemaakt aan de bookmarkfunctie. Nadat de resultatenpagina af was ben ik bezig geweest met het kijken hoe ik de detailpagina kon aanpakken. Na wat experimenten kwam ik eruit dat ik via de url die wordt meegegeven de gameID kon ophalen en met de ID weer een API call maken naar Rawg om de rest van de data op te halen voor de details. 
 
-# Samenvatting alle competenties
-(Richting het eind van het project)
+```js 
+// check url to get game id
+app.get("/game/:id", async (req, res) => {
+  const gameId = req.params.id;
+  const apiKey = process.env.API_KEY;
+
+  const response = await fetch(`https://api.rawg.io/api/games/${gameId}?key=${apiKey}`);
+  const gameDetails = await response.json();
+  console.log(response);
+
+  // Fetch screenshots
+  const screenshotsResponse = await fetch(`https://api.rawg.io/api/games/${gameId}/screenshots?key=${apiKey}`);
+  const screenshots = await screenshotsResponse.json();
+
+  res.render("gameDetails", {
+    game: gameDetails,
+    screenshots: screenshots.results,
+  });
+});
+```
+
+# Evalueren 🔎
+Gedurende het project twijfel ik niet om feedback te vragen/vragen te stellen aan Sonja en Ivo. Ik update waar ik mee bezig ben en vraag feedback over wat de beste aanpak kan zijn en hoe dit vervolgens in zijn werk gaat. Deze feedback is voor mij erg nuttig en ik ga er daarna meteen mee aan de slag, het was ook fijn om gedurende het project te horen dat we de goede kant op gaan met ons prototype en dat we goed bezig waren.
+
+# Samen Ontwerpen 🏓
+Om het prototype volledig maken communiceer ik regelmatig met de front-enders en vragen we elkaar om de status van waar we mee bezig zijn. Zo wilde James bijvoorbeeld graag een stukje back-end doen en hebben we dit met elkaar geregeld. Hij nam mijn werk over en ik ging vervolgens verder bouwen op zijn werk. 
+
+Gedurende het project als ik bijvoorbeeld even niet weet waar ik mee bezig kan of juist ergens mee bezig wil, vraag ik mijn teamleden om input/confirmatie en kan ik weer verder. Zoals eerder genoemd ook als ik vast loop of een manier van aanpak te weten wil komen vraag ik het aan de docenten. 
