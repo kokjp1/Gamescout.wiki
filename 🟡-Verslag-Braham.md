@@ -119,6 +119,92 @@ Nu de login code erin staat gemerged met de registratie code van Justin ben ik e
 
 * Ik heb gezocht naar de mogelijkheden van de API toepassing in de code. Ik heb de API toepassing wel kunnen vinden, maar hoorde achteraft dat Justin de toepassing al in de code had gezet, waardoor mijn code overbodig was. Hierdoor hebben we de code van Justin overgenomen en wordt er hiermee verder geïmplementeerd. De implementatie kan gedaan worden doormiddel van regels te geven aan de API.
 
+* Zelf ben ik gaan experimenteren met de forget password pagina. Dit is een pagina waarop het wachtwoord van de gebruiker opnieuw ingesteld kan worden, als de gebruiker het wachtwoord niet meer weet. Op deze manier wordt er gezorgd voor een uitweg als de gebruiker vast zit. Ik heb veel onderzoek gedaan naar hoe ik de wachtwoord kan laten resetten. De meest veilige manier om dit te doen is door een OTP te sturen naar het e-mailadres dat bekend is bij de database. Deze e-mail krijgt vervolgens een OTP (One Time Password). Met deze OTP kan het wachtwoord reset worden en kan de gebruiker weer inloggen zonder dat de gebruiker opnieuw alles in moet stellen voor een nieuw account.
+
+Hieronder staat de code weergegeven voor het doorvoeren van de OTP om het wachtwoord te resetten. Ik ben hier best wel lang mee bezig geweest, omdat er veel manieren zijn om de OTP op te kunnen halen. Zo werd er bijvoorbeeld op internet gezegd om Mongoose te gebruiken en crypto. Deze NPM zijn mij onduidelijk, waardoor ik opzoek ging naar een andere manier om de code erin te verwerken. Dit is mij uiteindelijk gelukt.
+
+Na het invoeren van de code, kwam ik een probleem tegen. Dit probleem had te maken met een server error na het versturen van de OTP. Dit probleem heb ik op kunnen lossen door de parser (deze stuurt alle requests en response door) boven de code te plaatsen, zodat dit als eerst wordt gelezen door de server.
+
+<details>
+<summery>De gebruikte code</summary>
+const transporter = nodemailer.createTransport({
+  host: 'smtp.gmail.com',
+  port: 587,
+  secure: false,
+  requireTLS: true,
+  auth: {
+    user: process.env.EMAIL_USERNAME,
+    pass: process.env.APP_PASSWORD,
+  },
+});
+
+
+function generateOTP() {
+  return Math.floor(100000 + Math.random() * 900000).toString();
+}
+
+app.post('/forget', async (req, res) => {
+  const { email } = req.body; 
+  const otp = generateOTP();
+
+  const mailOptions = {
+    to: email,
+    from: process.env.EMAIL,
+    subject: 'Your OTP for Password Reset',
+    text: `Your OTP is: ${otp}. It is valid for 5 minutes.`,
+  };
+
+  try {
+    await transporter.sendMail(mailOptions);
+    req.session.otp = otp; 
+    res.render('resetPassword.ejs', { otp }); 
+  } catch (error) {
+    console.error('Error sending OTP:', error);
+    res.status(500).json({ message: 'Failed to send OTP. Please try again.' });
+  }
+});
+
+
+
+app.get('/forget', (_, res) => {
+  res.render('forget.ejs', {
+  });
+});
+
+
+
+
+app.get('/resetPassword', (_, res) => {
+  res.render('resetPassword.ejs');
+});
+
+app.post('/resetPassword', async (req, res) => {
+  const { newPassword, confirmPassword, otp } = req.body;
+
+  // Check if the OTP matches
+  if (otp !== req.session.otp) {
+    return res.status(400).json({ message: 'Invalid OTP. Please try again.' });
+  }
+
+  // Proceed with password update logic
+  if (newPassword !== confirmPassword) {
+    return res.status(400).json({ message: 'Passwords do not match.' });
+  }
+
+  const hashedPassword = await bcrypt.hash(newPassword, 10);
+  // Update the user's password in the database (assuming user ID is stored in session)
+  await activeCollection.updateOne(
+    { _id: ObjectId(req.session.userId) },
+    { $set: { password: hashedPassword } }
+  );
+
+  // Clear the OTP from the session
+  delete req.session.otp;
+
+  res.status(200).json({ message: 'Password has been reset successfully.' });
+});
+</details
+
 
 ## Evalueren 
 
