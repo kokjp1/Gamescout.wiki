@@ -20,7 +20,7 @@
 
 ### Algemene werkzaamheden
 
-* In de backend heb ik mij over het algemeen bezig gehouden met: Node, routes en error handling. De functionaliteiten die de website meer leven in blazen heb ik hieronder verwerkt. 
+* In de backend heb ik mij over het algemeen bezig gehouden met: Node, routes en error handling.
 
 ### Functionaliteiten
 
