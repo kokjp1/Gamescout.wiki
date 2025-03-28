@@ -130,7 +130,7 @@ Ook heb ik een [Sitemap en een Interaction Flowchart](https://github.com/kokjp1/
 
 Onze app staat [hier](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#onze-app---gamescouter-) uitgelegd. In dit stuk van mijn verslag zal ik bepaalde code laten zien die ik geschreven heb / waar ik aan gewerkt heb. Ik zal daarbij uitleggen wat het doet en wat voor nieuwe technologie/code ik nu ken hierdoor.
 
-### 🔷Hoofdfunctionaliteit Matching API functie code
+### 🔷 Hoofdfunctionaliteit Matching API functie code
 
 Ookal ben ik "officieel" een front-ender, kwam er ook een hoop frontend bij kijken, en toen ben ik uiteindelijk op de een of andere manier toch _**ook**_ heel diep gedoken in de back-end code en heb ik uiteindelijk deze functie geschreven. Wat deze functie in het kort doet; 
 
