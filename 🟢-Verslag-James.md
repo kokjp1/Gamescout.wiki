@@ -144,4 +144,10 @@ Daarnaast hou ik natuurlijk ook dit verslag bij waarin ik documenteer hoe ik me 
 
 ## 👔 Professioneel ontwerpen
 
+
+
+Voor de officiele beoordeling gaan wij ons prototype presenteren aan de andere teams
+
 ## ✅ Vakkundig ontwerpen
+
+Onze code is voor zover mogelijk en belangrijk semantisch. We hebben aan de hand van linkjes en comments bronvermeldingen in de code gezet. Waar mogelijk schrijf ik ook via [CSS Nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting). Daarnaast hebben we ook als team bepaalde [regels en standaarden](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%93%9C-Github-standards-en-regels) besproken om consistente code te schrijven. Daarnaast heb ik de website zo responsive mogelijk gemaakt via Media Queries, calc() en bijv relatieve waardes (%, em, etc)
