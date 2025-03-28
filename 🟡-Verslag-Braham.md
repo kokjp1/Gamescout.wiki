@@ -218,7 +218,7 @@ app.post('/resetPassword', async (req, res) => {
 
 ## Evalueren 
 
-* Om na de prestatie van onze website na te gaan heb ik een extension gedownload in VS code. De extension heet Thunder Client. Met deze extension kan ik kijken naar wat de grootte is van het bestand en hoe snel de pagina wordt geladen. Op deze manier heb ik getest of de website een goede prestatie bied op het internet van tegenwoordig.
+* Om de prestatie van onze website te kunnen verifiëren heb ik een extension gedownload in VS code. De extension heet "Thunder Client". Met deze extension kan ik kijken naar wat de grootte is van het bestand en hoe snel de pagina wordt geladen. Op deze manier heb ik getest of de website een goede prestatie bied op het internet van tegenwoordig.
 
 ## Samen ontwerpen 👥
 
