@@ -2,4 +2,26 @@
 
 ## Competentie A. Orienteren en begrijpen 
 
-Ik heb samen met James onderzocht wat precies de technische aspecten zijn in ons probleem en hoe we dit kunnen oplossen en verwerken in een visueel design. We hebben nu een duidelijke visie wat we willen maken en ik kan dit ontwerpen in Figma 
+In de eerste week van het project heb ik onderzoek gedaan naar hoe we het concept kunnen omzetten in de styling van onze pagina, zo hebben we onderzocht naar wat de problemen zijn van onze gebruikers en dit omzetten naar een concept. Door documentatie te lezen en gebruikers needs van gamers te bekijken ben ik achter bepaalde problemen gekomen en heb ik dit samen met James vertaald in figma naar een ontwerp. Ik heb verschillende tuturials en opdrachten gemaakt onderander in List JS aangezien dit een nieuw element is waar ik nog nooit iets mee heb gedaan. 
+
+Competentie B. Verbeelden en conceptualiseren 
+
+Samen met James heb ik in Figma verschillende ontwerpen gemaakt en Vannuit de stylesheet die James heeft gemaakt verschillende pagina's 
+
+
+Competentie C.Prototypen 
+
+
+
+Competentie D. Evalueren 
+
+
+Competentie E. Samen ontwerpen
+
+Mijn mede frontender had al meer ervaring met frontend dan ikzelf en daardoor heb ik hem vaak om hulp gevraagd en naast de tuturials heb ik dus veel aan James gehad. Verder heb ik gecommuniceerd met de backenders onderandere op de bookmark pagina waar de opslaan functie aanwezig is, dit was een comobinatie van frontend en backend. 
+
+
+
+
+
+Same
