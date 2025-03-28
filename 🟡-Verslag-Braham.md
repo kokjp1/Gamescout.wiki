@@ -126,7 +126,7 @@ Hieronder staat de code weergegeven voor het doorvoeren van de OTP om het wachtw
 Na het invoeren van de code, kwam ik een probleem tegen. Dit probleem had te maken met een server error na het versturen van de OTP. Dit probleem heb ik op kunnen lossen door de parser (deze stuurt alle requests en response door) boven de code te plaatsen, zodat dit als eerst wordt gelezen door de server.
 
 <details>
-<summery>De gebruikte code</summary>
+<summary>De gebruikte code</summary>
 const transporter = nodemailer.createTransport({
   host: 'smtp.gmail.com',
   port: 587,
