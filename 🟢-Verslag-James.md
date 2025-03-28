@@ -14,45 +14,111 @@ Daarnaast heb ik aan de hand van [Job Stories en een User Story](https://github.
 
 Om de elementen van ons ontwerp duidelijk te maken heb ik een [stylesheet](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#stylesheet-) gemaakt. Deze stylesheet helpt ook met het vertalen van ontwerp naar code. Ik heb bijv. een plugin in figma gebruikt om automatisch mijn CSS :root te laten genereren via mijn stylesheet. 
 <details>
-<summary>voorbeeld figma plugin resultaat</summary>
+<summary>voorbeeld figma plugin / deepseek resultaat</summary>
 
     :root{
-    /* Colors */
-    --input-field-fill: rgba(217, 217, 217, 0.2);
-    --input-field-stroke: #8f8f8f;
-    --primary-gray: #23242a;
-    --link-url: #f75c87;
-    --primary-pink: #e54b75;
-    --primary-button-fill: #e54b75;
-    --primary-button-stroke: #ff6a93;
-    --secondary-button-stroke: #c71f4d;
-    --menu-active-unavailable: #696969;
-    --menu-hover: #bebebe;
-    --menu-hover-icon: #e54b75;
-    --menu-text: #23242a;
-    --menu-container: rgba(255, 255, 255, 0.4);
+    /* ==================== */
+    /* Color Palette */
+    /* ==================== */
+    --color-primary: #e54b75;
+    --color-primary-dark: #b02a4d;
+    --color-primary-light: #ff6a93;
+    --color-secondary: #ce6f89;
+    --color-accent: #ef9cb2;
   
-    /* Fonts */
-    --font-primary: "SF Pro Text", sans-serif;
-    --font-secondary: "Inter", sans-serif;
+    --color-gray-dark: #23242a;
+    --color-gray-medium: #696969;
+    --color-gray-light: #bebebe;
+    --color-gray-very-light: #dcdcdc;
   
-    --title-size: 4.5em;
-    --h1-size: 3em;
-    --h1-line-height: 6em;
-    --h2-size: 2em;
-    --h3-size: 1.5em;
-    --h3-line-height: 6em;
-    --subtext-size: 2em;
-    --menu-size: 2em;
-    --button-size: 2em;
-    --input-placeholder-size: 1.5em;
-    --input-label-size: 1.5em;
-    --link-url-text-size: 1.5em;
-    --test-size: 1em;
+    --color-text: white;
+    --color-text-muted: #a09dab;
+    --color-text-dark: var(--color-gray-dark);
   
+    --color-border: #8f8f8f;
+    --color-border-light: #a4a4a4;
+  
+    --color-error: #ff3a3a;
+    --color-error-light: #ffabab;
+  
+    --color-background-transparent: rgba(255, 255, 255, 0.15);
+    --color-background-semi-transparent: rgba(255, 255, 255, 0.675);
+    --color-background-blur: rgba(169, 169, 169, 0.75);
+
+    /* ==================== */
+    /* Gradients */
+    /* ==================== */
+    --gradient-primary: linear-gradient(
+    90deg, 
+    rgba(169, 169, 169, 0.85) 0%, 
+    rgba(200, 120, 142, 0.85) 70%, 
+    rgba(233, 116, 148, 0.85) 100%
+    );
+  
+    --gradient-primary-hover: linear-gradient(
+    90deg, 
+    rgba(169, 169, 169, 0.9) 0%, 
+    rgba(200, 120, 142, 0.9) 70%, 
+    rgba(233, 116, 148, 0.9) 100%
+    );
+  
+    --gradient-radial: radial-gradient(
+    circle, 
+    rgba(233, 116, 148, 1) 40%, 
+    rgba(169, 169, 169, 1) 100%
+    );
+
+    /* ==================== */
+    /* Typography */
+    /* ==================== */
+    --font-family: "SF Pro Text", sans-serif;
+    --font-family-alt: "Inter", sans-serif;
+  
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-heavy: 800;
+  
+    --font-size-xs: 0.85em;
+    --font-size-sm: 1em;
+    --font-size-md: 1.15em;
+    --font-size-lg: 1.25em;
+    --font-size-xl: 1.5em;
+    --font-size-xxl: 2em;
+    --font-size-xxxl: 3em;
+    --font-size-giant: 9.5em;
+  
+    --line-height-tight: 1;
+    --line-height-normal: 1.4;
+    --line-height-loose: 1.6;
+
+    /* ==================== */
     /* Effects */
-    --menu-backdrop-blur: blur(1.5em);
-    --menu-box-shadow: 0px 0px 0.5em rgba(0, 0, 0, 0.25);
+    /* ==================== */
+    --blur-amount: blur(6.7px);
+    --shadow-sm: 0 0 0.5em rgba(0, 0, 0, 0.25);
+    --shadow-md: 0 0.5em 1em rgba(0, 0, 0, 0.2);
+    --shadow-lg: 0px 0px 60px 1px var(--color-primary);
+    --shadow-input-thumb: 0 0 0.85em 0.25em var(--color-primary-light);
+  
+    /* ==================== */
+    /* Borders */
+    /* ==================== */
+    --border-radius-sm: 0.25em;
+    --border-radius-md: 0.35em;
+    --border-radius-lg: 0.5em;
+    --border-radius-xl: 0.75em;
+  
+    --border-width-thin: 0.1em;
+    --border-width-regular: 0.125em;
+    --border-width-thick: 0.15em;
+    --border-width-xthick: 0.2em;
+    --border-width-xxthick: 0.225em;
+    }
+
+    /* gegenereerd a.d.h.v. Deepseek */
 
 </details>
 
