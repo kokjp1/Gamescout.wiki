@@ -1,5 +1,9 @@
 # Verslag Braham
 
+* In dit verslag zal ik reflecteren op wat ik heb gedaan door te kijken naar de ontwikkeling die ik heb gedaan tijdens dit project. De groei in mijn ontwikkeling documenteer ik aan de hand van de competenties.
+
+https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-04-11.pdf
+
 ## Oriënteren en begrijpen 🤔
 
 * In de eerste week in teamverband heb ik alle benodigde elementen geïnstalleerd en rechtgezet op mijn MacBook en op mijn PC, zodat ik direct te werk kan gaan met het coderen in de backend. 
