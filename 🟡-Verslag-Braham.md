@@ -216,6 +216,10 @@ app.post('/resetPassword', async (req, res) => {
 
 ## Professioneel ontwerpen
 
-Het prototype gaan wij officieel aan andere teams presenteren, zodat wij als team een goed beeld hebben hoe onze website wordt gezien en wat er wel en niet duidelijk is aan de website.
+* Het prototype gaan wij officieel aan andere teams presenteren, zodat wij als team een goed beeld hebben hoe onze website wordt gezien en wat er wel en niet duidelijk is aan de website.
 
 ## Vakkundig ontwerpen
+
+* De code in de backend en ook frontend is geschreven met als doel een goede performance van onze website. Dit is behaald door zo min mogelijk onnodige code te schrijven. Ook de keuze van het laten zien van images hebben we zo zuinig mogelijk gedaan door te kijken naar de file size. Door de file size zo laag mogelijk te maken kunnen we ervoor zorgen dat de gebruiker niet zo snel van onze website af gaat.
+
+* Als team hebben we codingstandards opgesteld om een zo leesbaar en consistente code te schrijven. 
