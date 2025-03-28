@@ -128,3 +128,14 @@ Gedurende het project twijfel ik niet om feedback te vragen/vragen te stellen aa
 Om het prototype volledig maken communiceer ik regelmatig met de front-enders en vragen we elkaar om de status van waar we mee bezig zijn. Zo wilde James bijvoorbeeld graag een stukje back-end doen en hebben we dit met elkaar geregeld. Hij nam mijn werk over en ik ging vervolgens verder bouwen op zijn werk. 
 
 Gedurende het project als ik bijvoorbeeld even niet weet waar ik mee bezig kan of juist ergens mee bezig wil, vraag ik mijn teamleden om input/confirmatie en kan ik weer verder. Zoals eerder genoemd ook als ik vast loop of een manier van aanpak te weten wil komen vraag ik het aan de docenten. 
+
+# Georganiseerd ontwerpen 🗃️
+<details> <summary> Mijn taken weergegeven op ons projectboard </summary> 
+<img src="https://github.com/user-attachments/assets/9df6f443-0453-4a17-b437-cdfc196f6230" width="600">
+</details>
+Onze projectplanning was opgesteld en vervolgens heb ik al mijn taken neergezet en dit bijgehouden, wanneer de taken af zijn, in progress, of voor de toekomst. Verder is dit een gezamenlijke taakverdeling en kan je de teamleden assignen aan de taak waar ze aan hebben gewerkt. Verder worden de taken opgedeeld in front-end/back-end en op het type taak zoals "functionaliteit".
+Tot slot heb ik elke week deze wiki bijgehouden om mijn werkzaamheden (grotendeels prototypen) van elke week bij te houden en te noteren.
+
+# 
+
+
