@@ -138,6 +138,6 @@ Onze projectplanning was opgesteld en vervolgens heb ik al mijn taken neergezet 
 Tot slot gaan we ons prototype presenteren, zowel onofficieel aan medestudenten en officieel aan de docenten.
 
 # Vakkundig ontwerpen 🔬
-Wij hebben bij ons project universeel gebruik gemaakt van security (bijvoorbeeld mijn password hashing en onze xss), zorgen we voor toegankelijkheid, houden we ons allemaal aan dezelfde coding standards en maken we gebruik van linters om errors te voorkomen en errors te kunnen oplossen.
+Wij hebben bij ons project gebruik gemaakt van security, wij in de back-end met bijvoorbeeld mijn password hashing en onze xss. Verder zorgen we voor toegankelijkheid, houden we ons allemaal aan dezelfde coding standards en maken we gebruik van ESLint om errors te voorkomen en errors te kunnen oplossen.
 
 
