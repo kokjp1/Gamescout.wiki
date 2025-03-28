@@ -133,9 +133,11 @@ Gedurende het project als ik bijvoorbeeld even niet weet waar ik mee bezig kan o
 <details> <summary> Mijn taken weergegeven op ons projectboard </summary> 
 <img src="https://github.com/user-attachments/assets/9df6f443-0453-4a17-b437-cdfc196f6230" width="600">
 </details>
-Onze projectplanning was opgesteld en vervolgens heb ik al mijn taken neergezet en dit bijgehouden, wanneer de taken af zijn, in progress, of voor de toekomst. Verder is dit een gezamenlijke taakverdeling en kan je de teamleden assignen aan de taak waar ze aan hebben gewerkt. Verder worden de taken opgedeeld in front-end/back-end en op het type taak zoals "functionaliteit".
-Tot slot heb ik elke week deze wiki bijgehouden om mijn werkzaamheden (grotendeels prototypen) van elke week bij te houden en te noteren.
+Onze projectplanning was opgesteld en vervolgens heb ik al mijn taken neergezet en dit bijgehouden, wanneer de taken af zijn, in progress, of voor de toekomst. Verder is dit een gezamenlijke taakverdeling en kan je de teamleden assignen aan de taak waar ze aan hebben gewerkt. Verder worden de taken opgedeeld in front-end/back-end en op het type taak zoals "functionaliteit". Verder heb ik elke week deze wiki bijgehouden om mijn werkzaamheden (grotendeels prototypen) van elke week bij te houden en te noteren.
 
-# 
+Tot slot gaan we ons prototype presenteren, zowel onofficieel aan medestudenten en officieel aan de docenten.
+
+# Vakkundig ontwerpen 🔬
+Wij hebben bij ons project universeel gebruik gemaakt van security (bijvoorbeeld mijn password hashing en onze xss), zorgen we voor toegankelijkheid, houden we ons allemaal aan dezelfde coding standards en maken we gebruik van linters om errors te voorkomen en errors te kunnen oplossen.
 
 
