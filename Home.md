@@ -4,7 +4,7 @@
 Teamleden:
 * James Kok - 500931100 - **Frontend**
 * Justin Admiraal - 500904597 _Backend_
-* Braham Singh - [studentnummer] _Backend_
+* Braham Singh - 500939729 _Backend_
 * Thijs Dekker - [studentnummer] **Frontend**
 
 Docent(en): 
