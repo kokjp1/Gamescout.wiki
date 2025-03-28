@@ -230,7 +230,7 @@ Niet alleen backend heb ik om hulp gevraagd. Soms heb ik ook hulp gevraagd aan d
 
 ## Professioneel ontwerpen
 
-* Het prototype gaan wij officieel aan andere teams presenteren, zodat wij als team een goed beeld hebben hoe onze website wordt gezien en wat er wel en niet duidelijk is aan de website.
+
 
 ## Vakkundig ontwerpen
 
