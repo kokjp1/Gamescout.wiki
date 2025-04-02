@@ -217,7 +217,7 @@ app.post('/resetPassword', async (req, res) => {
 
 * Om mijzelf verder te verdiepen in het project ben ik gaan denken in wat andere websites hebben dat de webstie speciaal maakt. Ik ben vooral gaan focussen op de login pagina van websites. Deze login pagina's waren goed toegankelijk om in te loggen en ook nog goed beveiligd te gelijk. In het project zijn al veel veiligheidsmaatregelen getroffen om de hackers een stap voor te zijn. Hierdoor ben ik gaan kijken naar de toegankelijkheid van de website en heb gekeken naar de inlog manieren van websites. Zo zag ik bij best veel websites (inclusief github zelf) dat je met een eerder gemaakt account van een groot bedrijf kan inloggen. Zo kun je google gebruiken om jezelf direct in te loggen op de website. Deze toegankelijkheid heb ik ook geprobeerd om te maken. Zo heb ik in Google cloud een project opgestart. In dit project heb ik de authenticatie van google gekoppeld aan de url van het project. Daarnaast heb ik ook een aantal keys verkregen die ik nodig heb om het project en google met elkaar te verbinden.
 
-<a href=https://www.youtube.com/watch?v=X4mtsWfhNzw>How to connect google with any NodeJs project<a>
+<a href=https://www.youtube.com/watch?v=X4mtsWfhNzw>How to connect google with any NodeJs project</a>
 
 ## Evalueren 
 
