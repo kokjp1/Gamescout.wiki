@@ -11,7 +11,7 @@
 ### [🧪 Evalueren & Testen](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%A7%AA-Evalueren-&-Testen)
 
 ## Verslagen
-### [Verslag James](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A2-Verslag-James) 
-### [Verslag Justin](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%94%B5-Verslag-Justin)
-### [Verslag Thijs](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A0Verslag-Thijs)
-### [Verslag Braham](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A1-Verslag-Braham) 
+### [🟢 Verslag James](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A2-Verslag-James) 
+### [🔵 Verslag Justin](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%94%B5-Verslag-Justin)
+### [🟠 Verslag Thijs](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A0Verslag-Thijs)
+### [🟡 Verslag Braham](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A1-Verslag-Braham) 
