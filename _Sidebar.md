@@ -5,13 +5,13 @@
 ### [💭 Conceptualisering](https://github.com/kokjp1/ProjectTech/wiki/💭-Conceptualisering)
 
 ## Github standards en regels
-### [Normen en Waarden / Github Regels en standards](https://github.com/kokjp1/ProjectTech/wiki/Normen-en-Waarden-/-Github-Regels-en-standards)
+### [📜 Github Standards & Regels](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%93%9C-Github-standards-en-regels)
 
 ## Testen & Evalueren
-### [Evalueren & Testen](https://github.com/kokjp1/ProjectTech/wiki/Evalueren-&-Testen)
+### [🧪 Evalueren & Testen](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%A7%AA-Evalueren-&-Testen)
 
 ## Verslagen
-### [Verslag James](https://github.com/kokjp1/ProjectTech/wiki/Verslag-James)
-### [Verslag Justin](https://github.com/kokjp1/ProjectTech/wiki/Verslag-Justin)
-### [Verslag Thijs](https://github.com/kokjp1/ProjectTech/wiki/Verslag-Thijs)
-### [Verslag Braham](https://github.com/kokjp1/ProjectTech/wiki/Verslag-Braham)
+### [Verslag James](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A2-Verslag-James) 
+### [Verslag Justin](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%94%B5-Verslag-Justin)
+### [Verslag Thijs](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A0Verslag-Thijs)
+### [Verslag Braham](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%9F%A1-Verslag-Braham) 
