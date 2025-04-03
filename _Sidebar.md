@@ -4,7 +4,7 @@
 ## Conceptualisering
 ### [💭 Conceptualisering](https://github.com/kokjp1/ProjectTech/wiki/💭-Conceptualisering)
 
-## 📜 Github standards en regels
+## Github standards en regels
 ### [📜 Github Standards & Regels](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%93%9C-Github-standards-en-regels)
 
 ## Testen & Evalueren
