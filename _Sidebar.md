@@ -1,9 +1,9 @@
-# Home 
+## Home 
 
-# Conceptualisering
+## Conceptualisering
 
-# Github standards en regels
+## Github standards en regels
 
-# Testen & Evalueren
+## Testen & Evalueren
 
-# Verslag James
+## Verslag James
