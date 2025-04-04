@@ -16,7 +16,7 @@ https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-0
 
 ## Verbeelden en conceptualiseren 💭
 
-* Ik heb de user story opgesteld om een beter beeld te krijgen wat de gebruiker zou kunnen doen op onze website. Ook wil ik weten wat het doel van de gebruiker zal zijn op de website en of dit behaald kan worden. Aan de hand van ons onderwerp en de needs van de gebruiker heb ik de user story op kunnen stellen. De needs hierin is het verkrijgen van een game aan de hand van de preferentie van de gebruiker en het onderwerp is gaming. Hierbij matchen wij de games aan de gebruiker, zodat de gebruiker direct een game kan vinden die de gebruiker kan spelen.
+* Om een beter beeld te krijgen van de doelen van de gebruiker op de website heb ik een user story opgesteld. Met deze user story kan de haalbaarheid van de gebruikersdoelen achterhaald worden. De user story heb ik opgesteld aan de hand van het ontwerp, dat opgesteld is door James, en door de needs van de gebruiker. De user needs bij onze website is de gebruiker matchen met de game die het beste bij de gebruiker past. Hierin stellen we aan de hand van een aantal vragen die over het onderwerp (gaming) gaan een lijst aan games op die het beste passen bij de voorkeur van de gebruiker. Deze lijst aan games wordt opgehaald uit de API.
 
 
 
@@ -24,7 +24,13 @@ https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-0
 
 ### Algemene werkzaamheden
 
-* In de backend heb ik mij over het algemeen bezig gehouden met: Node, routes en error handling.
+* In de backend heb ik mij over het algemeen bezig gehouden met: Node, routes en error handling. 
+
+** Node heb ik gebruikt om bepaalde packages (npm packages) te downloaden. Met deze packages kunnen er nieuwe functionaliteiten ontworpen worden.
+
+** Met de routes zijn er nieuwe pagina's opgesteld en verbonden met elkaar, zodat de pagina's geen error ondervinden bij het zoeken van de pagina in de url.
+
+** De error handling is belangrijk om te doen, zo kan er achterhaald worden wat er fout gaat als de website bijvoorbeeld niet laad of als er een verkeerde url wordt gezocht die niet bestaat.
 
 ### Functionaliteiten
 
