@@ -240,9 +240,13 @@ Niet alleen backend heb ik om hulp gevraagd. Soms heb ik ook hulp gevraagd aan d
 
 ## Georganisseerd ontwerpen
 
+* Om georganiseerd te ontwerpen is er door James een Github project opgesteld. In dit project kan er goed bekeken worden wie welke taak doet en welke taken er nog gedaan moet worden. Ook kan er gekeken worden naar de categorie van de werkzaamheden. Zo kan er in de backend gecodeerd worden, maar ook in de front end. Ook kan het onderwerp van de werkzaamheden bekeken worden, zo hebben we functionaliteit, technisch/n.v.t. en pagina. 
+
+Ook hou ik alles bij in de wiki, zodat alles wat er tijdens het project is gebeurd in een goed documentatie wordt vastgelegd. In de wiki vertel ik bij elke competentie wat ik ervoor gedaan heb en hoe ik erin ben gegroeid. 
+
 ## Professioneel ontwerpen
 
-
+* Om onze website professioneel aan te pakken hebben we als team de website gepresenteerd aan andere studenten. Met behulp van het presenteren kan er feedback verzameld worden en verwerkt worden in het project. Ook individueel feedback ophalen van medestudenten voor onze website is een goede professionele manier om de website te verbeteren. 
 
 ## Vakkundig ontwerpen
 
