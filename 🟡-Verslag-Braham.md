@@ -26,9 +26,9 @@ https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-0
 
 * In de backend heb ik mij over het algemeen bezig gehouden met: Node, routes en error handling. 
 
-* * Node heb ik gebruikt om bepaalde packages (npm packages) te downloaden. Met deze packages kunnen er nieuwe functionaliteiten ontworpen worden.
+  * Node heb ik gebruikt om bepaalde packages (npm packages) te downloaden. Met deze packages kunnen er nieuwe functionaliteiten ontworpen worden.
 
-* * Met de routes zijn er nieuwe pagina's opgesteld en verbonden met elkaar, zodat de pagina's geen error ondervinden bij het zoeken van de pagina in de url.
+  * Met de routes zijn er nieuwe pagina's opgesteld en verbonden met elkaar, zodat de pagina's geen error ondervinden bij het zoeken van de pagina in de url.
 
 ** De error handling is belangrijk om te doen, zo kan er achterhaald worden wat er fout gaat als de website bijvoorbeeld niet laad of als er een verkeerde url wordt gezocht die niet bestaat.
 
