@@ -30,7 +30,7 @@ https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-0
 
   * Met de routes zijn er nieuwe pagina's opgesteld en verbonden met elkaar, zodat de pagina's geen error ondervinden bij het zoeken van de pagina in de url.
 
-** De error handling is belangrijk om te doen, zo kan er achterhaald worden wat er fout gaat als de website bijvoorbeeld niet laad of als er een verkeerde url wordt gezocht die niet bestaat.
+  * De error handling is belangrijk om te doen, zo kan er achterhaald worden wat er fout gaat als de website bijvoorbeeld niet laad of als er een verkeerde url wordt gezocht die niet bestaat.
 
 ### Functionaliteiten
 
