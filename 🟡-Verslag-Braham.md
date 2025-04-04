@@ -136,6 +136,14 @@ https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-0
 
 * Nu de sessions werkend is er gekeken naar het verbeteren van de laad snelheid van de website. Deze laad snelheid kan worden verkleind, door gebruik van kleinere file formaten. Zoals bij plaatjes. Ook het aantal code zo kort en krachtig houden helpt hierbij. Toch was ik nog opzoek naar een manier om de website nog sneller te laden. Om dit te kunnen bepalen heb ik gekeken naar de npm "Compressions". Met deze npm kan de file size verkleind worden, doordat compressions de files compressed naar een kleiner formaat. Deze functie heb ik verwerkt in de code en kwam erachter dat de npm de file size juist vergroot. Dit was niet de bedoeling. Ik ben hierdoor verder gaan onderzoeken in de code en gaan kijken naar wat er mis kan zijn. Ik heb ook dit ook verder getest met de code en zonder de code. Ik ben erachter gekomen dat als de code voor de npm niet wordt gebruikt, maar wel de npm require wordt aangegeven in de code dat de file size verkleind tot een formaat van 0-1 byte per pagina. Dit is enorm laag. Hierdoor heb ik de code weggehaald, maar heb wel de require compression behouden, zodat de performance optimaal blijft.
 
+<details> <summary> Performance test </summary>
+
+![image](https://github.com/user-attachments/assets/42ca10ca-8959-4de4-bc43-03559e96d2fd)
+![image](https://github.com/user-attachments/assets/76bffa24-db45-43fc-96e4-c36b2559cf7b)
+
+
+</details>
+
 * Ik heb gezocht naar de mogelijkheden van de API toepassing in de code. Ik heb de API toepassing wel kunnen vinden, maar hoorde achteraft dat Justin de toepassing al in de code had gezet, waardoor mijn code overbodig was. Hierdoor hebben we de code van Justin overgenomen en wordt er hiermee verder geïmplementeerd. De implementatie kan gedaan worden doormiddel van regels te geven aan de API.
 
 * Zelf ben ik gaan experimenteren met de forget password pagina. Dit is een pagina waarop het wachtwoord van de gebruiker opnieuw ingesteld kan worden, als de gebruiker het wachtwoord niet meer weet. Op deze manier wordt er gezorgd voor een uitweg als de gebruiker vast zit. Ik heb veel onderzoek gedaan naar hoe ik de wachtwoord kan laten resetten. De meest veilige manier om dit te doen is door een OTP te sturen naar het e-mailadres dat bekend is bij de database. Deze e-mail krijgt vervolgens een OTP (One Time Password). Met deze OTP kan het wachtwoord reset worden en kan de gebruiker weer inloggen zonder dat de gebruiker opnieuw alles in moet stellen voor een nieuw account.
