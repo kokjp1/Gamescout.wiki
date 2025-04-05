@@ -324,3 +324,12 @@ section {
 }
 ```
 Ik zelf heb niet aan de security gewerkt omdat dat een taak was voor de back-end teamleden. Wel heb ik ESLint opgezet en gebruikt om de code regelmatig te checken. Er was wel 1 probleem met ESLint. ESLint kan geen EJS bestanden lezen, waardoor hij bepaalde functies/elementen ziet als "undefined" omdat ze in de EJS allemaal geimporteerd worden. Ik heb dit opgelost door aan ChatGPT te vragen hoe ik ESLint kan forceren om bepaalde dingen te negeren.
+
+Nog meer responsiveness (screenshots)
+
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsiveIOS1.png" width="15%">
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC1.png" width="50%"><br>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsiveIOS2.png" width="15%">
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC2.png" width="50%"><br>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsiveIOS3.png" width="15%">
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC3.png" width="50%">
