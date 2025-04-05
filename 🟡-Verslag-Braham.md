@@ -241,7 +241,9 @@ app.post('/resetPassword', async (req, res) => {
 
 ## Evalueren 
 
-* Om de prestatie van onze website te kunnen verifiëren heb ik een extension gedownload in VS code. De extension heet "Thunder Client". Met deze extension kan ik kijken naar wat de grootte is van het bestand en hoe snel de pagina wordt geladen. Op deze manier heb ik getest of de website een goede prestatie bied op het internet van tegenwoordig.
+* Om de prestatie van onze website te kunnen verifiëren heb ik een extension gedownload in Visual studio code. De extension heet "Thunder Client". Met deze extension kan ik kijken naar wat de grootte is van het bestand en hoe snel de pagina wordt geladen. Op deze manier heb ik getest of de website een goede prestatie biedt op het internet van tegenwoordig.
+
+* Om feedback te kunnen ontvangen op ons product hebben we ons product gepresenteerd in de les. Aan de hand van de presentatie kan er feedback verzameld worden. De feedback hebben we gekregen in de vorm van complimenten en vragen over hoe een bepaalde proces is gemaakt. Zo werd er gevraagd hoe ik Google heb kunnen koppelen aan de website. Dit heb ik vervolgens uitgelegd door te vertellen dat Google een open source aan API heeft. Hierop kunnen er bepaalde koppelingen gemaakt worden met Google-services. Zo heb ik de toepassing van authenticatie met Google geopend op Google Cloud en dit gekoppeld aan de website. Met de Google Cloud kunnen er nog veel meer API’s gebruikt worden als toepassing op de website. 
 
 ## Samen ontwerpen 👥
 
@@ -256,6 +258,11 @@ Niet alleen backend heb ik om hulp gevraagd. Soms heb ik ook hulp gevraagd aan d
 Ook hou ik alles bij in de wiki, zodat alles wat er tijdens het project is gebeurd in een goed documentatie wordt vastgelegd. In de wiki vertel ik bij elke competentie wat ik ervoor gedaan heb en hoe ik erin ben gegroeid. 
 
 ## Professioneel ontwerpen
+
+* Aan de hand van de feedback sessies heb ik mijn werk kunnen laten zien en er feedback op kunnen verzamelen. Ik heb niet veel vragen gehad over codes. Hierdoor heb ik niet veel hulp nodig gehad van de docent. Wel heb ik een aantal kleine code vragen aan mijn teamgenoten gesteld en hier hulp bij ontvangen. De code vragen die ik hierdoor heb gehad, waren verholpen voordat ik de docent heb kunnen spreken. 
+
+Ook heb ik feedback gekregen op de wiki. Hierop heb ik wel goede feedback ontvangen, waaronder het beter beschrijven van het onderzoeksproces. Dit heb ik vervolgens verbeterd.
+
 
 * Om onze website professioneel aan te pakken hebben we als team de website gepresenteerd aan andere studenten. Met behulp van het presenteren kan er feedback verzameld worden en verwerkt worden in het project. Ook individueel feedback ophalen van medestudenten voor onze website is een goede professionele manier om de website te verbeteren. 
 
