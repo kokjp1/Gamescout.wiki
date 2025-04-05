@@ -8,6 +8,8 @@ Competentie B. Verbeelden en conceptualiseren
 
 Samen met James hebben we op Figma schermen uitgewerkt die we kunnen gebruiken bij het coderen. Er zullen tijdens het ontwikkelen zeker nog dingen veranderen maar een sterke basis helpt erg met het coderen.
 
+![](https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/bookmarks.png)
+
 <img src=
 
 Competentie C.Prototypen 
