@@ -2,12 +2,13 @@
 
 ## Competentie A. Orienteren en begrijpen 
 
-In de eerste week van het project heb ik onderzoek gedaan naar hoe we het concept kunnen omzetten in de styling van onze pagina, zo hebben we onderzocht naar wat de problemen zijn van onze gebruikers en dit omzetten naar een concept. Door documentatie te lezen en gebruikers needs van gamers te bekijken ben ik achter bepaalde problemen gekomen en heb ik dit samen met James vertaald in figma naar een ontwerp. Ik heb verschillende tuturials en opdrachten gemaakt onderander in List JS aangezien dit een nieuw element is waar ik nog nooit iets mee heb gedaan. 
+In de eerste week van het project heb ik onderzoek gedaan naar hoe we het concept kunnen omzetten in de styling van onze pagina, zo hebben we onderzocht naar wat de problemen zijn van onze gebruikers en dit omzetten naar een concept. Door documentatie te lezen en gebruikers needs van gamers te bekijken ben ik achter bepaalde inzichten gekomen en heb ik dit samen met James vertaald in figma naar een ontwerp. Ik heb verschillende tuturials en opdrachten gemaakt onderander in List JS aangezien dit een nieuw element is waar ik nog nooit iets mee heb gedaan. En dit later in het project wil gaan toepassen om dit te leren.
 
 Competentie B. Verbeelden en conceptualiseren 
 
-Samen met James heb ik in Figma verschillende ontwerpen gemaakt en Vannuit de stylesheet die James heeft gemaakt verschillende pagina's 
+Samen met James hebben we op Figma schermen uitgewerkt die we kunnen gebruiken bij het coderen. Er zullen tijdens het ontwikkelen zeker nog dingen veranderen maar een sterke basis helpt erg met het coderen.
 
+<img src=
 
 Competentie C.Prototypen 
 
