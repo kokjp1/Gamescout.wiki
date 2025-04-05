@@ -270,6 +270,35 @@ Voor de officiele beoordeling gaan wij ons prototype presenteren aan Ivo & Sonja
 
 ## ✅ Vakkundig ontwerpen
 
-Onze code is voor zover mogelijk en belangrijk semantisch. We hebben aan de hand van linkjes en comments bronvermeldingen in de code gezet. Waar mogelijk schrijf ik ook via [CSS Nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting). Daarnaast hebben we ook als team bepaalde [regels en standaarden](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%93%9C-Github-standards-en-regels) besproken om consistente code te schrijven. Daarnaast heb ik de website zo responsive mogelijk gemaakt via Media Queries, calc() en bijv relatieve waardes (%, em, etc). Ook de CSS :root variabelen zijn uitgebreid gebruikt in onze code om bijv een light-mode functie efficient te kunnen schrijven en consistente waardes te gebruiken voor onze elementen.
+Onze code is voor zover mogelijk en belangrijk semantisch. We hebben aan de hand van linkjes en comments bronvermeldingen in de code gezet. Waar mogelijk schrijf ik ook via [CSS Nesting](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting). Daarnaast hebben we ook als team bepaalde regels en standaarden besproken om consistente code te schrijven. Daarnaast heb ik de website zo responsive mogelijk gemaakt via Media Queries, calc() en bijv relatieve waardes (%, em, etc). Ook de CSS :root variabelen zijn uitgebreid gebruikt in onze code om bijv een light-mode functie efficient te kunnen schrijven en consistente waardes te gebruiken voor onze elementen.
 
+Voorbeelden responsive code;
+
+```css
+/*Scalende Font size*/
+font-size: calc(var(--font-size-xxl) + 1.5vw);
+```
+```css
+/*Op telefoon -> verander row naar column*/
+@media (max-width: 768px) {
+  .bestResults {
+    flex-direction: column;
+    article.bestResult {
+      flex-direction: column;
+  } 
+}
+```
+```css
+/*Responsive font sizes*/
+font-size: clamp(1.5rem, 3vw + 1rem, 3em);
+```
+```css
+/*Scaling swiper carousel*/
+section {
+  width: calc(60% - 25%);
+  max-width: 1200px;
+  height: 40vw;
+  max-height: 1200px;
+}
+```
 Ik zelf heb niet aan de security gewerkt omdat dat een taak was voor de back-end teamleden. Wel heb ik ESLint opgezet en gebruikt om de code regelmatig te checken. Er was wel 1 probleem met ESLint. ESLint kan geen EJS bestanden lezen, waardoor hij bepaalde functies/elementen ziet als "undefined" omdat ze in de EJS allemaal geimporteerd worden. Ik heb dit opgelost door aan ChatGPT te vragen hoe ik ESLint kan forceren om bepaalde dingen te negeren.
