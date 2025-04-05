@@ -174,17 +174,13 @@ Ook heb ik een Sitemap en een Interaction Flowchart gemaakt. De sitemap dient he
 
 ## 🔧 Prototypen
 
-Onze app staat [hier](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#onze-app---gamescouter-) uitgelegd. In dit stuk van mijn verslag zal ik bepaalde code laten zien die ik geschreven heb / waar ik aan gewerkt heb. Ik zal daarbij uitleggen wat het doet en wat voor nieuwe technologie/code ik nu ken hierdoor.
+In dit stuk van mijn verslag zal ik bepaalde code laten zien die ik geschreven heb / waar ik aan gewerkt heb.
 
 ### 🔷 Hoofdfunctionaliteit Matching API functie code
 
 Ookal ben ik "officieel" een front-ender, kwam er ook een hoop frontend bij kijken, en toen ben ik uiteindelijk op de een of andere manier toch _**ook**_ heel diep gedoken in de back-end code en heb ik uiteindelijk deze functie geschreven. Wat deze functie in het kort doet; 
 
 Hij haalt de waardes uit een .EJS form en slaat die op in een aantal variabelen. Omdat er ook een optie is om geen jaartal op te geven bij je query, hebben we een If statement om dat op te lossen in de query parameters 
-
-<details>
-  <summary><b>Toon code</b></summary>
-
   ```javascript
 
   app.post("/gameFinderForm", gameFormHandler);
@@ -229,9 +225,35 @@ Hij haalt de waardes uit een .EJS form en slaat die op in een aantal variabelen.
     res.render("results.ejs", { games: data.results });
   }
 ```
-</details>
+List.JS Sorteerfunctie
+```javascript
+document.addEventListener("DOMContentLoaded", function () {
+  const sortButton = document.querySelector(".sort-button");
+  const gameList = new List("game-list", {
+    valueNames: ["name", "released", "rating"]
+  });
 
+  updateSortButton();
 
+  document.getElementById("sort-A-Z-ascending").onclick = function() {
+    gameList.sort("name", { order: "asc" });
+    resetAnimations();
+    updateSortButton("Sort by: A-Z");
+  };
+
+  function updateSortButton(text = "Sort by:") {
+    sortButton.textContent = text;
+  }
+```
+EJS Templating
+```html
+<div id="tags">
+     <p>Released: <br /><%= game.released %></p>
+     <p>Rating: <br /><%= game.rating %></p>
+     <p>Genres: <br /><%= game.genres.map(genre => genre.name).join(", ") %></p>
+     <p>Metacritic score: <br /><%= game.metacritic || 'Geen metacritic score.' %></p>
+</div>
+```
 ## 🤔 Evalueren
 
 Tijdens de lessen probeer ik nuttige vragen te stellen en mijn docenten te betrekken in ons project. Ook vraag ik geregeld Ivo & Sonja om hulp bij mijn code / ons project, waardoor zij ook een kijkje krijgen in waar wij mee bezig zijn. Vaak komt hier dan ook nog andere nuttige feedback uit naast de vraag die ik eerst stelde. Ook krijg ik/wij vaak nog even een bevestiging dat we goed op weg zijn, wat mij persoonlijk motiveert om verder te werken. Ook laat dit de ontvangen feedback nog wat "completer" klinken, omdat je niet alleen de verbeterpunten te horen krijgt, maar ook wat er al goed gaat.
