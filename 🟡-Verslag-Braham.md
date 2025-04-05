@@ -34,12 +34,9 @@ https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-0
 
 ### Functionaliteiten
 
-* Ik heb een cooldown timer gemaakt dat afgaat als de gebruiker te vaak zijn wachtwoord of gebruikersnaam fout in typt. De code heb ik wel gemaakt met behulp van Copilot, maar is achteraf gecheckt en getest door mij, zodat alles kloppend is.
-
 * Om de veiligheid en het aantal functionaliteiten te verbeteren heb ik ervoor gekozen om mij te verdiepen in de 'cooldown timer' functie. Deze functie houdt in dat de gebruiker een bepaald aantal keer het wachtwoord verkeerd in mag toetsen. Als het aantal foute wachtwoorden wordt overschreden dan moet de gebruiker wachten (de cooldown timer). Na de verstreken tijd krijgt de gebruiker nog een kans om het wachtwoord goed in te vullen. 
 
- * Om deze functionaliteit te maken heb ik gebruik gemaakt van copilot extension in VS code. De gemaakte code heb ik achteraf gecheckt en heb de localhost ook gecheckt op de browser. Deze cooldown timer was hier wel goed werkend. Wel bleek deze toepassing teveel errors te genereren bij het toepassen van meer andere functionaliteiten. Zo bleek de timer heel vaak direct te refreshen bij de website refresh. Ook kon je gewoon direct inloggen op de pagina tijdens de cooldown. Samen met het team hebben we besloten om deze functie te verwijderen. Inplaats van deze functie hebben we ervoor gekozen om andere functionaliteiten te verbeteren en ware security improvements toe te passen bij het inloggen. 
-
+* Om deze functionaliteit te maken heb ik gebruik gemaakt van copilot extension in Visual Studio code. De gemaakte code heb ik achteraf gecheckt en heb de localhost ook gecheckt op de browser. Deze cooldown timer was hier wel goed werkend. Wel bleek deze toepassing te veel fouten te genereren bij het toepassen van meer andere functionaliteiten. Zo bleek de timer heel vaak direct te resetten bij de website refresh. Ook kon je gewoon direct inloggen op de pagina tijdens de cooldown. Samen met het team hebben we besloten om deze functie te verwijderen. Inplaats van deze functie hebben we ervoor gekozen om andere functionaliteiten te verbeteren en ware security verbeteringen toe te passen bij het inloggen. 
 
 <details>
 <summary>De verkregen cooldown timer code</summary>
@@ -235,7 +232,7 @@ app.post('/resetPassword', async (req, res) => {
 });
 </details>
 
-* Om mijzelf verder te verdiepen in het project ben ik gaan denken in wat andere websites hebben dat de webstie speciaal maakt. Ik ben vooral gaan focussen op de login pagina van websites. Deze login pagina's waren goed toegankelijk om in te loggen en ook nog goed beveiligd te gelijk. In het project zijn al veel veiligheidsmaatregelen getroffen om de hackers een stap voor te zijn. Hierdoor ben ik gaan kijken naar de toegankelijkheid van de website en heb gekeken naar de inlog manieren van websites. Zo zag ik bij best veel websites (inclusief github zelf) dat je met een eerder gemaakt account van een groot bedrijf kan inloggen. Zo kun je google gebruiken om jezelf direct in te loggen op de website. Deze toegankelijkheid heb ik ook geprobeerd om te maken. Zo heb ik in Google cloud een project opgestart. In dit project heb ik de authenticatie van google gekoppeld aan de url van het project. Daarnaast heb ik ook een aantal keys verkregen die ik nodig heb om het project en google met elkaar te verbinden.
+* Om mijzelf verder te verdiepen in het project ben ik gaan onderzoeken in wat andere websites hebben dat de webstie speciaal maakt. Ik ben vooral gaan focussen op de login pagina van websites. Deze login pagina's waren goed toegankelijk om in te loggen en ook nog goed beveiligd te gelijk. In het project zijn al veel veiligheidsmaatregelen getroffen om de hackers een stap voor te zijn. Hierdoor ben ik gaan kijken naar de toegankelijkheid van de website en heb gekeken naar de inlog manieren van websites. Zo zag ik bij best veel websites (inclusief github zelf) dat je met een eerder gemaakt account van een groot bedrijf kan inloggen. Zo kun je google gebruiken om jezelf direct in te loggen op de website. Deze toegankelijkheid heb ik ook geprobeerd om te maken. Zo heb ik in Google cloud een project opgestart. In dit project heb ik de authenticatie van google gekoppeld aan de url van het project. Daarnaast heb ik ook een aantal keys verkregen die ik nodig heb om het project en google met elkaar te verbinden.
 
 [How to connect Google with any NodeJS project](https://www.youtube.com/watch?v=X4mtsWfhNzw)
 
@@ -251,7 +248,7 @@ app.post('/resetPassword', async (req, res) => {
 
 Niet alleen backend heb ik om hulp gevraagd. Soms heb ik ook hulp gevraagd aan de James. Bij hem heb ik vele verschillende feedback kunnen verzamelen en toepassingen in mijn code kunnen verwerken die de website een boost geeft.
 
-## Georganisseerd ontwerpen
+## Georganiseerd ontwerpen
 
 * Om georganiseerd te ontwerpen is er door James een Github project opgesteld. In dit project kan er goed bekeken worden wie welke taak doet en welke taken er nog gedaan moet worden. Ook kan er gekeken worden naar de categorie van de werkzaamheden. Zo kan er in de backend gecodeerd worden, maar ook in de front end. Ook kan het onderwerp van de werkzaamheden bekeken worden, zo hebben we functionaliteit, technisch/n.v.t. en pagina. 
 
