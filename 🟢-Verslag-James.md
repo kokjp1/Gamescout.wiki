@@ -1,20 +1,57 @@
-# Verslag James 
+# 💭 Oriënteren & Begrijpen 
 
-In dit verslag ga ik mijn ontwikkeling in de competenties documenteren tijdens project Tech
+Ik heb een Technische Analyse gedaan om te kijken hoe we het ontwerpprobleem kunnen gaan tacklen. Door uit te werken wat we gaan gebruiken / nodig hebben voor verschillende onderdelen van onze app, krijg ik een beter beeld van het ontwerpprobleem. Deze Technische Analyse heeft mij waardevolle inzichten gebracht over de structuur van de app waardoor ik nu beter weet hoe ik aan de slag kan.
 
-📌 https://dlo.mijnhva.nl/content/enforced/124294-CMDLO2/CMDcompetenties2324-2023-04-11.pdf
+### technische analyse
+* `MongoDB` > voor de databases van de gebruikers 
+    * Gebruikers toevoegen aan de database (registreren) + Gebruikers valideren via de database (inloggen)
 
-## 💭 Oriënteren & Begrijpen 
+* `Rawg.Io` > API voor de games die we willen gebruiken op onze app
+    * https://rawg.io/apidocs
 
-Ik heb een [Technische Analyse](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#techniek-%EF%B8%8F) gedaan om te kijken hoe we het ontwerpprobleem kunnen gaan tacklen. Door uit te werken wat we gaan gebruiken / nodig hebben voor verschillende onderdelen van onze app, krijg ik een beter beeld van het ontwerpprobleem. Deze Technische Analyse heeft mij waardevolle inzichten gebracht over de structuur van de app waardoor ik nu beter weet hoe ik aan de slag kan.
+* `Node.Js` > JS Environment > NPM Packages:
 
-Daarnaast heb ik aan de hand van [Job Stories en een User Story](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#job-stories-) mij ingeleefd in de gebruiker en zijn/haar wensen. Hierdoor heb ik een beter beeld van wat er verwacht wordt van de app en heb ik een beter begrip van het ontwerpprobleem.
+    * EJS > Frontend maken 
+    * Express > Web Server hosten / accessen
+    * MongoDB > MongoDB connecten met de code
+    * Nodemon > Server auto-refreshen
+    * Dotenv > Gevoelige data veilig opslaan/gebruiken
+    * Bcrypt > Wachtwoorden versleutelen via hashing (npm hash)
+    * Hash > Simpele hashing functionaliteit (voor niet-gevoelige data)
+    * ESLint > Linter om fouten uit JS te halen en globale variabelen te beheren
+    * ListJS > Makkelijk toegankelijke en dynamische lists maken
+    * XSS > Veiligheidsmaatregel tegen cross-site scripting
+    * Compression > Responses verkleinen met Gzip voor snellere laadtijden
+    * Sessions > Sessies opslaan en beheren voor gebruikerslogin
+    * Nodemailer > E-mails versturen vanuit je app (zoals activatiemails of wachtwoordherstel)
+    * Passport > Authenticatie met gebruikers, o.a. via Google login
+
+
+* `Programmeertalen` > .EJS .CSS .JS .ENV .JSON (.HTML?) 
+
+Daarnaast heb ik aan de hand van Job Stories en een User Story mij ingeleefd in de gebruiker en zijn/haar wensen. Hierdoor heb ik een beter beeld van wat er verwacht wordt van de app en heb ik een beter begrip van het ontwerpprobleem.
+
+#### Registreren en inloggen
+* Wanneer de gebruiker onze website gaat gebruiken, wil hij eerst een account aan kunnen maken en hiermee kunnen inloggen, zodat hij vaker gebruik kan maken van de site om altijd nieuwe games te vinden.
+#### Matching functionaliteit
+* Wanneer de gebruiker nieuwe games wilt ontdekken, wil hij een matching functie kunnen gebruiken, zodat de gebruiker een goede manier heeft om nieuwe bijpassende games te vinden.
+* Wanneer de gebruiker nieuwe games wilt ondekken, wil hij zijn favoriete game genres kunnen kiezen en filteren, zodat hij games kan vinden die onder deze genres vallen.
+#### Game detailpagina
+* Wanneer de gebruiker de gematchde games te zien krijgt, wil hij de mogelijkheid hebben om op een gematchde game te klikken, zodat hij meer te weten kan komen over deze game.
+* Wanneer de gebruiker de gematchde games te zien krijgt, wil hij de mogelijkheid hebben om op een gematchde game op te slaan, zodat hij de games op een ander moment kan terugvinden.
+
+
 
 ## 🎨 Verbeelden & Conceptualiseren
 
-Om de elementen van ons ontwerp duidelijk te maken heb ik een [stylesheet](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#stylesheet-) gemaakt. Deze stylesheet helpt ook met het vertalen van ontwerp naar code. Ik heb bijv. een plugin in figma gebruikt om automatisch mijn CSS :root te laten genereren via mijn stylesheet. 
-<details>
-<summary>voorbeeld figma plugin / deepseek resultaat</summary>
+Om de elementen van ons ontwerp duidelijk te maken heb ik een stylesheet gemaakt. Deze stylesheet helpt ook met het vertalen van ontwerp naar code. Ik heb bijv. een plugin in figma gebruikt om automatisch mijn CSS :root te laten genereren via mijn stylesheet. 
+
+**stylesheet**
+
+<img src="https://github.com/kokjp1/ProjectTech/raw/main/.wiki-images/stylesheetcolors.png" width="45%">
+<img src="https://github.com/kokjp1/ProjectTech/raw/main/.wiki-images/stylesheet.png" width="45%">
+
+**figma plugin / deepseek resultaat**
 
     :root{
     /* ==================== */
@@ -120,11 +157,20 @@ Om de elementen van ons ontwerp duidelijk te maken heb ik een [stylesheet](https
 
     /* gegenereerd a.d.h.v. Deepseek */
 
-</details>
 
-Daarnaast heb ik [schermen uitgewerkt](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#scherm-ontwerpen-%EF%B8%8F) zodat het coderen en visualiseren van de app makkelijker wordt. Ik heb geleerd dat coderen zonder een voorbeeld (ontworpen schermen) het je veel moeilijker maakt. Als je een richtlijn hebt om vanaf te werken gaat het coderen veel soepeler en is het dus ook leuker. Om op deze schermen te komen heb ik een aantal [schetsen](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#scherm-ontwerpen-%EF%B8%8F) gemaakt van de app / de interacties in de app
+Daarnaast heb ik schermen uitgewerkt zodat het coderen en visualiseren van de app makkelijker wordt. Ik heb geleerd dat coderen zonder een voorbeeld (ontworpen schermen) het je veel moeilijker maakt. Als je een richtlijn hebt om vanaf te werken gaat het coderen veel soepeler en is het dus ook leuker. Om op deze schermen te komen heb ik een aantal schetsen gemaakt van de app / de interacties in de app
 
-Ook heb ik een [Sitemap en een Interaction Flowchart](https://github.com/kokjp1/ProjectTech/wiki/%F0%9F%92%AD-Conceptualisering#gamescouter-functies-%EF%B8%8F) gemaakt. De sitemap dient het idee van de app duidelijk in kaart te brengen en is een simpel overzicht voor de routes/paginas van de app. De Interaction Flowchart is bedoelt om ons in te leven in de gebruiker, zodat wij kunnen kijken of er oppervlakkige problemen vroegtijdig opgelost kunnen worden. Hiermee houden we vanaf dag 1 de UX in ons hoofd  
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/schetsen.png" width=90% height=90%>
+
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher1.jpg" width=45% height=45%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher2.jpg" width=45% height=45%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher3.jpg" width=45% height=45%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/gamematcher4.jpg" width=45% height=45%>
+
+Ook heb ik een Sitemap en een Interaction Flowchart gemaakt. De sitemap dient het idee van de app duidelijk in kaart te brengen en is een simpel overzicht voor de routes/paginas van de app. De Interaction Flowchart is bedoelt om ons in te leven in de gebruiker, zodat wij kunnen kijken of er oppervlakkige problemen vroegtijdig opgelost kunnen worden. Hiermee houden we vanaf dag 1 de UX in ons hoofd  
+
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/appwireflow.png" width=45% height=45%>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/sitemap.png" width=45% height=45%>
 
 ## 🔧 Prototypen
 
@@ -210,9 +256,17 @@ Daarnaast hou ik natuurlijk ook dit verslag bij waarin ik documenteer hoe ik me 
 
 ## 👔 Professioneel ontwerpen
 
+### AI / Voor mijzelf nadenken
 
+Tijdens het werken aan onze app, ben ik een aantal keer tegen hetzelfde probleem aangelopen. Ik probeer nuttig gebruik te maken van AI, maar AI geeft me ook vaak genoeg overbodige code. Ik heb er daarom van tijd tot tijd expres voor gekozen om iets niet uit te werken als ik het niet snapt, of het gevoel heb dat AI incorrecte/onnodige code genereert. Aan de andere kant, als ik het idee heb dat ik dit wel echt kan gebruiken of snappen, vraag ik door. Ik blijf dan doorvragen tot het dusdanig versimpeld is, dat ik het idee heb dat de code goed zou passen tussen mijn code. Daarnaast zorgt dit er ook voor dat ik het beter snap.
 
-Voor de officiele beoordeling gaan wij ons prototype presenteren aan de andere teams
+Een ander dilemma wat ik tegen gekomen ben tijdens het programmeren was Intersection observers. Ik wilde een animatie per resultaat op de resultatenpagina. Ik twijfelde of een intersection observer wel handig was, omdat (voor zover ik weet) alle resultaten wel meteen ingeladen worden, maar pas weergegeven worden als ze in beeld zijn. Dus om performance mee te nemen vroeg ik aan AI of er een alternatief voor was. Vervolgens kwam AI met een javascript functie met een loop en een lazy-loading style oplossing. Ik besloot dat dit het niet waard was om te implementeren, omdat een intersection observer een stuk minder code vereist, en weinig tot geen impact had op de performance van onze site. 
+
+### Presenteren
+
+Elke week hebben we een feedback gesprek om te kijken hoe het ervoor staat met ons project. Ik heb tijdens de meeste presentaties de taak op mij genomen om onze site te presenteren aan Ivo / Andere teams. Uit deze feedbackgesprekken heb ik nuttige informatie en validatie gehaald voor ons project.
+
+Voor de officiele beoordeling gaan wij ons prototype presenteren aan Ivo & Sonja. Tijdens deze presentatie zal ik de app volledig demonstreren. Daarnaast zal iedereen stukken van zijn eigen code presenteren/uitleggen, om niet alleen te laten zien wat we gemaakt hebben maar ook *hoe* we het gemaakt hebben
 
 ## ✅ Vakkundig ontwerpen
 
