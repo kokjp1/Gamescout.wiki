@@ -1,8 +1,11 @@
 # 💭 Oriënteren & Begrijpen 
 
+### technische analyse
+
 Ik heb een Technische Analyse gedaan om te kijken hoe we het ontwerpprobleem kunnen gaan tacklen. Door uit te werken wat we gaan gebruiken / nodig hebben voor verschillende onderdelen van onze app, krijg ik een beter beeld van het ontwerpprobleem. Deze Technische Analyse heeft mij waardevolle inzichten gebracht over de structuur van de app waardoor ik nu beter weet hoe ik aan de slag kan.
 
-### technische analyse
+<hr>
+
 * `MongoDB` > voor de databases van de gebruikers 
     * Gebruikers toevoegen aan de database (registreren) + Gebruikers valideren via de database (inloggen)
 
@@ -29,7 +32,11 @@ Ik heb een Technische Analyse gedaan om te kijken hoe we het ontwerpprobleem kun
 
 * `Programmeertalen` > .EJS .CSS .JS .ENV .JSON (.HTML?) 
 
+### Job Stories
+
 Daarnaast heb ik aan de hand van Job Stories en een User Story mij ingeleefd in de gebruiker en zijn/haar wensen. Hierdoor heb ik een beter beeld van wat er verwacht wordt van de app en heb ik een beter begrip van het ontwerpprobleem.
+
+<hr>
 
 #### Registreren en inloggen
 * Wanneer de gebruiker onze website gaat gebruiken, wil hij eerst een account aan kunnen maken en hiermee kunnen inloggen, zodat hij vaker gebruik kan maken van de site om altijd nieuwe games te vinden.
@@ -266,7 +273,7 @@ Ik vraag ook geregeld een Back-Ender in ons team te kijken naar de Front-End Cod
 
 https://github.com/users/kokjp1/projects/8/views/1
 
-<details> <summary> demonstratie van Ons Github Project (Mijn taken highlighted) </summary> 
+demonstratie van Ons Github Project 
 
 <img src="https://github.com/user-attachments/assets/062d2c43-b067-46f3-808b-99becdb6184e" width="500">
 
@@ -329,7 +336,9 @@ Nog meer responsiveness (screenshots)
 
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsiveIOS1.png" width="15%">
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC1.png" width="50%"><br>
+<hr>
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsiveIOS2.png" width="15%">
-<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC2.png" width="50%"><br>
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC2.png" width="57.5%"><br>
+<hr>
 <img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsiveIOS3.png" width="15%">
-<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC3.png" width="50%">
+<img src="https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/ResponsivePC3.png" width="57.5%">
