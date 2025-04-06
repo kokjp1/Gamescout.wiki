@@ -28,13 +28,16 @@ Ik heb code geschreven voor de styling van enkele pagina's, dit waren vooral din
 
 ![](https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/codebookmark.png)
 
-Wat basis styling was wel leuk om te doen maar nog niet iets nieuws waar ik nog nooit mee gewerkt had, de list jS functie leek mij een leuke functie om aan te werken aangezien dit volledig nieuw was voor mij en ik hier dus veel van kon leren.
+Wat basis styling was wel leuk om te doen maar nog niet iets nieuws waar ik nog nooit mee gewerkt had, de list jS functie leek mij een leuke en belangrijke functie om aan te werken aangezien dit volledig nieuw was voor mij en ik hier dus veel van kon leren.
 
 ![](https://github.com/kokjp1/ProjectTech/blob/41b520de68115298965201fa4a446f3e2cbadcfb/.wiki-images/listjscode.png)
 
 ![](https://github.com/kokjp1/ProjectTech/blob/41b520de68115298965201fa4a446f3e2cbadcfb/.wiki-images/listjs2.png)
 
+Ook heb ik een testplan geschreven en deze aan verschillende studenten afgelegd zodat we een beter inzicht konden krijgen in wat er misschien nog beter kan of er nog tips zijn.
+
 Competentie D. Evalueren 
+
 
 
 Competentie E. Samen ontwerpen
