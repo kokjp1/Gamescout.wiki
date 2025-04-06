@@ -41,8 +41,7 @@ Ook heb ik een testplan geschreven en deze aan verschillende studenten afgelegd 
 
 ## Competentie D. Evalueren 
 
-Soms vond ik het lastig om bepaalde taken op te pakken aangezien ik minder goed in coderen was dan de rest van het groepje , ondanks dit heb ik toch nieuwe dingen geleerd en zo toch een steentje bijgedragen aan het project. 
-
+Soms vond ik het lastig om bepaalde taken op te pakken aangezien ik minder goed in coderen was dan de rest van het groepje , hierdoor vond ik het soms lastig om me op bepaalde projecten te storten. Toch hebben we bepaalde dingen gevonden waar ik niet zo goed in was en waar ik wel aan kon werken op mijn eigen tempo om zo toch nieuwe dingen te leren. Mijn mede frontender kon mij vaak helpen als ik vastliep maar liet me wel mijn eigen ding doen waardoor ik toch nieuwe dingen kon leren. De feedback van Ivo en Sonja was fijn , door de presentatie en de feedback tijdens de calls wist ik waar ik nog aan kon werken en dat we de goede kant op gaan in het project.
 
 ## Competentie E. Samen ontwerpen
 
