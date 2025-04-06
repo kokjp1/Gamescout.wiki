@@ -2,7 +2,13 @@
 
 ## Evalueren 
 
+Tijdens dit project hebben we een hoop nieuwe dingen geleerd, en een oprechte kijk gekregen in hoe het professioneel coderen nou is. Ik zeg niet dat dit is hoe het bij elk bedrijf gaat, maar dit is wel een hele grote stap vergeleken met alleen HTML/CSS/JS. Over het algemeen ging het project heel erg goed. 
+We zijn allemaal redelijk tevreden over ons eindresultaat. Een aantal dingen die we nog hadden kunnen toepassen als we meer tijd hadden zijn;
 
+* > Multer Profielfoto's
+* > Nog meer feedback uit de testen halen / nog meer testen
+* > Extra functies zoals een vrienden systeem, etc.
+* > Nettere vormgeving 
 
 ## Testen
 
