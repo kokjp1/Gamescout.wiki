@@ -1,5 +1,5 @@
 ## Home
-### [Home pagina - Quick Start](https://github.com/kokjp1/ProjectTech/wiki)
+### [🏠 Home pagina - Quick Start](https://github.com/kokjp1/ProjectTech/wiki)
 
 ## Conceptualisering
 ### [💭 Conceptualisering](https://github.com/kokjp1/ProjectTech/wiki/💭-Conceptualisering)
