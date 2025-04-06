@@ -26,75 +26,11 @@ Voor mij was het werken in een team aan een project op GitHub nieuw en heb ik al
 
 Ik heb code geschreven voor de styling van enkele pagina's, dit waren vooral dingen die ik al eerder heb gedaan in Frontend of bij internetstandaarden. Na even opfrissen kwam ik er weer redelijk in.
 
-a {
-  text-decoration: none;
-}
-ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5em;
-  align-items: center;
-}
+![](https://github.com/kokjp1/ProjectTech/blob/main/.wiki-images/codebookmark.png)
 
-ul li {
-  width: 50%;
-}
+Wat basis styling was wel leuk om te doen maar nog niet iets nieuws waar ik nog nooit mee gewerkt had, de list jS functie leek mij een leuke functie om aan te werken aangezien dit volledig nieuw was voor mij en ik hier dus veel van kon leren.
 
-li article {
-  display: flex;
-  gap: 1em;
-  padding: 1.5em;
-  background: var(--gradient-primary);
-  backdrop-filter: var(--blur-amount);
-  -webkit-backdrop-filter: var(--blur-amount);
-  border-radius: var(--border-radius-xl);
-  border: var(--border-width-xxthick) solid var(--color-gray-light);
-  font-size: var(--font-size-sm);
-  width: 100%;
-  color: var(--color-text);
-  align-items: center;
-  animation: formFadeIn 1.5s forwards;
-  transition: all 0.4s ease-out;
-}
-
-li article img {
-  width: 120px;
-  height: 120px;
-  object-fit: cover;
-  border-radius: var(--border-radius-lg);
-}
-
-li article div {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-li article h2 {
-  margin: 0 0 0.5em 0;
-  font-size: var(--font-size-md);
-}
-
-li article p {
-  margin: 0.25em 0;
-  font-size: var(--font-size-sm);
-}
-
-li article:hover {
-  transform: scale(1.05);
-  box-shadow: var(--shadow-lg);
-  background: var(--gradient-primary-hover);
-}
-
-h1 {
-  text-align: center;
-  margin-top: 1em;
-  margin-bottom: 1em;
-}
-
+![](https://github.com/kokjp1/ProjectTech/commit/41b520de68115298965201fa4a446f3e2cbadcfb)
 
 
 Competentie D. Evalueren 
