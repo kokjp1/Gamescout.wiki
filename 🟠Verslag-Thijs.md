@@ -22,7 +22,7 @@ Ook heb ik gekeken naar vergelijkbare websites en wat voor structuur zij hebben 
 
 Voor mij was het werken in een team aan een project op GitHub nieuw en heb ik als eerste leren werken met het mergen, pushen en pullen van aparte branches. Eerst was het noodzaak om hier comfortabel mee te worden voordat ik andere dingen begon te doen. James was al wat verder gegaan met de frontendstyling en had al een prototype in elkaar gezet, ik heb alle variabele verbonden aan de kleuren van de website. Het werken in EJS bestanden en aparte css bestanden was nieuw voor mij maar dit kreeg ik snel door.
 
-## Styling
+### ## Styling
 
 Ik heb code geschreven voor de styling van enkele pagina's, dit waren vooral dingen die ik al eerder heb gedaan in Frontend of bij internetstandaarden. Na even opfrissen kwam ik er weer redelijk in.
 
