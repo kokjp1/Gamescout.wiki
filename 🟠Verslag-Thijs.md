@@ -39,16 +39,23 @@ Ook heb ik een testplan geschreven en deze aan verschillende studenten afgelegd 
 ![](https://github.com/kokjp1/ProjectTech/blob/5d2c434d90476ca9b684711f2fd19a04cb751c0f/.wiki-images/testplan.png)
 
 
-Competentie D. Evalueren 
+## Competentie D. Evalueren 
+
+Soms vond ik het lastig om bepaalde taken op te pakken aangezien ik minder goed in coderen was dan de rest van het groepje , ondanks dit heb ik toch nieuwe dingen geleerd en zo toch een steentje bijgedragen aan het project. 
 
 
+## Competentie E. Samen ontwerpen
 
-Competentie E. Samen ontwerpen
+Mijn mede frontender had al meer ervaring met frontend dan ikzelf en daardoor heb ik hem vaak om hulp gevraagd en naast de tuturials heb ik dus veel aan James gehad. Verder heb ik gecommuniceerd met de backenders onderandere op de bookmark pagina waar de opslaan functie aanwezig is, dit was een comobinatie van frontend en backend. Ik heb al mijn vragen kunnen stellen en werd geholpen wanneer ik ergens vastliep, ook werd ik toch losgelaten om nieuwe dingen te leren.
 
-Mijn mede frontender had al meer ervaring met frontend dan ikzelf en daardoor heb ik hem vaak om hulp gevraagd en naast de tuturials heb ik dus veel aan James gehad. Verder heb ik gecommuniceerd met de backenders onderandere op de bookmark pagina waar de opslaan functie aanwezig is, dit was een comobinatie van frontend en backend. 
+## Georganiseerds ontwerpen
+
+Alle taken staan opgeslagen in een taakverdeling op GitHub , hierdoor kunnende makkelijk af en aanvinken waar we mee bezig zijn. Door eerst alle ontwerpen te hebben gemaakt op Figma hadden wij een georganiseerde structuur met het coderen en wisten we waar we mee bezig waren.
 
 
+## Vakkundig ontwerpen
 
+Aan het begin van het project had ik soms nog moeite me aan bepaalde code standards te houden en was mijn css nog best wel slordig , James heeft mij geholpen met het netjes kunnen weergeven van me css en zo geen onnodige code te hebben staan. Aan het einde van het project heb ik geleerds om nettere code te schrijven.
 
 
 Same
