@@ -56,7 +56,7 @@ Om feedback van buitenstaande partijen te verzamelen hebben we 2 mensen onze app
 
 > Nee niet echt, ja alleen een terug knop.
 
-### 🔶 Test Persoon 3 - Britt Haanstra
+### 🔶 Test Persoon 3 - Britt Haanstra (Niet van CMD)
 
 1. Liep je ergens tegenaan bij het doorlopen van de pagina’s?
 
