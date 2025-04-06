@@ -36,7 +36,8 @@ Wat basis styling was wel leuk om te doen maar nog niet iets nieuws waar ik nog 
 
 Ook heb ik een testplan geschreven en deze aan verschillende studenten afgelegd zodat we een beter inzicht konden krijgen in wat er misschien nog beter kan of er nog tips zijn.
 
-![](https://github.com/kokjp1/ProjectTech/commit/5d2c434d90476ca9b684711f2fd19a04cb751c0f)
+![](https://github.com/kokjp1/ProjectTech/blob/5d2c434d90476ca9b684711f2fd19a04cb751c0f/.wiki-images/testplan.png)
+
 
 Competentie D. Evalueren 
 
