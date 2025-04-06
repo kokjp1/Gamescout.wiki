@@ -16,7 +16,7 @@ We zijn nu een paar dagen verder, en we hebben een aantal dingen weten te verwer
 4. Zijn er functionele dingen die je in ons ontwerp nog mist?
 5. Zijn er visuele dingen die je in ons ontwerp nog mist? 
 
-### 🔶 Test Persoon 1 - Susan
+### 🔶 Test Persoon 1 - Susan (Klas Ivo)
 
 1. Liep je ergens tegenaan bij het doorlopen van de pagina’s?
 
