@@ -18,7 +18,7 @@ Ook heb ik gekeken naar vergelijkbare websites en wat voor structuur zij hebben 
 
 
 
-Competentie C.Prototypen 
+## Competentie C.Prototypen 
 
 Voor mij was het werken in een team aan een project op GitHub nieuw en heb ik als eerste leren werken met het mergen, pushen en pullen van aparte branches. Eerst was het noodzaak om hier comfortabel mee te worden voordat ik andere dingen begon te doen. James was al wat verder gegaan met de frontendstyling en had al een prototype in elkaar gezet, ik heb alle variabele verbonden aan de kleuren van de website. Het werken in EJS bestanden en aparte css bestanden was nieuw voor mij maar dit kreeg ik snel door.
 
