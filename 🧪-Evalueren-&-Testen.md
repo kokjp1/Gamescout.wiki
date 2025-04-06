@@ -2,9 +2,13 @@
 
 ## Evalueren 
 
+
+
 ## Testen
 
 Om feedback van buitenstaande partijen te verzamelen hebben we 2 mensen onze app laten testen. Alleereerst zijn we begonnen met een aantal vragen opstellen en een testplan te bedenken. Aan de hand hiervan zullen onze testpersonen feedback geven op onze app, zodat we de app kunnen verbeteren.
+
+We zijn nu een paar dagen verder, en we hebben een aantal dingen weten te verwerken in onze app. Zo hebben we nu een volledig werkende terug knop (niet alleen voor de bookmark pagina, maar voor alles). Daarnaast hebben we ook de Splash Screen (homepagina volgens Susan), geupdate met wat extra uitleg.
 
 1. Liep je ergens tegenaan bij het doorlopen van de pagina’s?
 2. Begreep je gelijk wat je moest doen?
