@@ -30,7 +30,7 @@ Ik heb code geschreven voor de styling van enkele pagina's, dit waren vooral din
 
 Wat basis styling was wel leuk om te doen maar nog niet iets nieuws waar ik nog nooit mee gewerkt had, de list jS functie leek mij een leuke functie om aan te werken aangezien dit volledig nieuw was voor mij en ik hier dus veel van kon leren.
 
-![](https://github.com/kokjp1/ProjectTech/commit/41b520de68115298965201fa4a446f3e2cbadcfb)
+
 
 
 Competentie D. Evalueren 
