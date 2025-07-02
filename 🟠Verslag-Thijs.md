@@ -65,6 +65,8 @@ Voor dit onderdeel heb ik zelfstandig een extra functionaliteit gebouwd: een kno
 
 <img width="564" alt="Scherm­afbeelding 2025-07-02 om 12 27 19" src="https://github.com/user-attachments/assets/afc89f5d-c1ad-49a8-a719-9fb001215fe6" />
 
+<img width="560" alt="Scherm­afbeelding 2025-07-02 om 12 28 41" src="https://github.com/user-attachments/assets/2295d435-c1e1-4f96-bea7-20a8cb60f154" />
+
 Vakkundig ontwerpen:
 
 Daarnaast heb ik ESLint geïnstalleerd en geconfigureerd binnen mijn project. ESLint helpt bij het automatisch opsporen van fouten en het naleven van consistente codeconventies. Door hiermee te werken ben ik zorgvuldiger gaan programmeren, met meer aandacht voor leesbaarheid, structuur en onderhoudbaarheid van mijn code. Dit draagt bij aan vakkundig ontwerpen, omdat ik niet alleen functionele oplossingen bouw, maar ook let op kwaliteit en duurzaamheid van de code.
