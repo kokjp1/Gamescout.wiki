@@ -63,6 +63,8 @@ Prototype:
 
 Voor dit onderdeel heb ik zelfstandig een extra functionaliteit gebouwd: een knop waarmee gebruikers al hun bookmarks in één keer kunnen verwijderen. Dit heb ik technisch uitgewerkt door zowel de frontend (JavaScript in bookmark.js) als de backend (een nieuwe route in server.js) aan te passen. Hierdoor kreeg ik beter inzicht in hoe verschillende onderdelen van een prototype — zoals interactie, logica en dataverwerking samenwerken.
 
+<img width="564" alt="Scherm­afbeelding 2025-07-02 om 12 27 19" src="https://github.com/user-attachments/assets/afc89f5d-c1ad-49a8-a719-9fb001215fe6" />
+
 Vakkundig ontwerpen:
 
 Daarnaast heb ik ESLint geïnstalleerd en geconfigureerd binnen mijn project. ESLint helpt bij het automatisch opsporen van fouten en het naleven van consistente codeconventies. Door hiermee te werken ben ik zorgvuldiger gaan programmeren, met meer aandacht voor leesbaarheid, structuur en onderhoudbaarheid van mijn code. Dit draagt bij aan vakkundig ontwerpen, omdat ik niet alleen functionele oplossingen bouw, maar ook let op kwaliteit en duurzaamheid van de code.
