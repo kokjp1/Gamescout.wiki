@@ -57,4 +57,12 @@ Alle taken staan opgeslagen in een taakverdeling op GitHub , hierdoor kunnende m
 Aan het begin van het project had ik soms nog moeite me aan bepaalde code standards te houden en was mijn css nog best wel slordig , James heeft mij geholpen met het netjes kunnen weergeven van me css en zo geen onnodige code te hebben staan. Aan het einde van het project heb ik geleerds om nettere code te schrijven.
 
 
-Same
+## Herkansing toelichtingen 
+
+Prototype:
+
+Voor dit onderdeel heb ik zelfstandig een extra functionaliteit gebouwd: een knop waarmee gebruikers al hun bookmarks in één keer kunnen verwijderen. Dit heb ik technisch uitgewerkt door zowel de frontend (JavaScript in bookmark.js) als de backend (een nieuwe route in server.js) aan te passen. Hierdoor kreeg ik beter inzicht in hoe verschillende onderdelen van een prototype — zoals interactie, logica en dataverwerking samenwerken.
+
+Vakkundig ontwerpen:
+
+Daarnaast heb ik ESLint geïnstalleerd en geconfigureerd binnen mijn project. ESLint helpt bij het automatisch opsporen van fouten en het naleven van consistente codeconventies. Door hiermee te werken ben ik zorgvuldiger gaan programmeren, met meer aandacht voor leesbaarheid, structuur en onderhoudbaarheid van mijn code. Dit draagt bij aan vakkundig ontwerpen, omdat ik niet alleen functionele oplossingen bouw, maar ook let op kwaliteit en duurzaamheid van de code.
